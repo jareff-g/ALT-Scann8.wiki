@@ -1,0 +1,8 @@
+### Expert mode
+Expert mode can be enabled with command line parameter'-e'
+* Auto Exposure: Allows to disable or enable automatic exposure. When disabled, it allows to increase or decrease the exposure value of the camera. When enabled, the checkbox 'Match wait' allows forcing the scanning process to wait until the camera automatic exposure has determined the current value.
+* Automatic White Balance: Same as for the exposure, allows to disable or enable AWB. When disabled, you can select the value for the red and blue gains of the camera. The 'Match wait' checkbox has the same purpose as for the automatic exposure.
+* Match margin: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
+* Focus control: Allow to select a specific area of the image when performing focus. Also zoom in and out of the image.
+* Stabilization: As the scanning process when using PiCamera 2 on Bullseye 64 bit is faster then with the original version, in some cases he captured image can be blurry. This stabilization delay pauses the process for the number of milliseconds stated in order to allow the film to completely stop.
+* Hole mark position: No functional effect on the scanning process. Just allows to have a visual reference when adjusting the variables in the Arduino code intended to set each frame at the best possible position.
