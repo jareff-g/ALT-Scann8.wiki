@@ -2,6 +2,9 @@
 <p align="center">
 <img src="https://user-images.githubusercontent.com/98735354/203362286-3537ff5f-8a58-46e2-b2dd-7589abbeedcd.png" width="800" />
 </p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/98735354/208230952-d42f3e6d-1757-4104-8cae-d96873e6c9a9.png" width="800" />
+</p>
 
 * START Scan: Initiates the film scanning process
 * Target Folder: Defines the folder where scanned frames will be stored
