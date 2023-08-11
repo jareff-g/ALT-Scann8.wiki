@@ -6,3 +6,5 @@ Expert mode can be enabled with command line parameter'-e'
 * Focus control: Allow to select a specific area of the image when performing focus. Also zoom in and out of the image.
 * Stabilization: As the scanning process when using PiCamera 2 on Bullseye 64 bit is faster then with the original version, in some cases he captured image can be blurry. This stabilization delay pauses the process for the number of milliseconds stated in order to allow the film to completely stop.
 * Hole mark position: No functional effect on the scanning process. Just allows to have a visual reference when adjusting the variables in the Arduino code intended to set each frame at the best possible position.
+* Frame align: These two parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Default values are assigned for each film type (Regular 8 / Super 8), but might need adjustment as they are dependent on the specs of each scanner build.
+** test
