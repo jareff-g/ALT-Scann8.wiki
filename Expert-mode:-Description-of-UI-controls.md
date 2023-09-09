@@ -1,5 +1,6 @@
 ### Expert mode
 Expert mode can be enabled with command line parameter'-e'
+![image](https://github.com/jareff-g/ALT-Scann8/assets/98735354/21b7bfe5-4864-4ef2-b98a-78396ee22c79)
 * **Auto Exposur**e: Allows to disable or enable automatic exposure. When disabled, it allows to increase or decrease the exposure value of the camera. When enabled, the checkbox 'Match wait' allows forcing the scanning process to wait until the camera automatic exposure has determined the current value.
 * **Automatic White Balance**: Same as for the exposure, allows to disable or enable AWB. When disabled, you can select the value for the red and blue gains of the camera. The 'Match wait' checkbox has the same purpose as for the automatic exposure.
 * **Match margin**: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
