@@ -20,3 +20,5 @@
 * **Negative image**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, not sure resulting images will look fine).
 * **Real time display ON**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not really usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
 * **Focus zoom**: Zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
+
+Note: Current version of the code displays three additional buttons for functionalities (HDR, HQ, Turbo) that have not been completed, and probably never will. Please ignore them.
