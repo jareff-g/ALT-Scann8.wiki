@@ -1,0 +1,5 @@
+In this page you can find some changes and additions I have done to the great original design of Torulf.
+
+* [Focus Helper](https://www.thingiverse.com/thing:5603947): Allows focusing the scanner using a knob, much easier than manually moving the lens plate part back and forth by hand.
+* [Pich Roller](https://www.thingiverse.com/thing:5583753): After experiencing some issues with the film sliding on the capstan, I decided to try the same mechanism old cassettes used: Having another cylinder (in the process I found out it is called pinch roller) making pressure against the capstan. As long as you clean regularly both the capstan and the pinch roller (soap and water only) it does the job.
+* [Micro-switch for traction switch](https://www.thingiverse.com/thing:5541340): This allows for a more solid traction switch, and as side benefit it makes easier to hide the cables below the panel. However you might want to try the design of Torulf, I have not tried it but it looks a quite clever design.
