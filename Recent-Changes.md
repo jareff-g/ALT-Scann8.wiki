@@ -1,3 +1,6 @@
+* 8th Oct 2023:
+  * New field 'Fine tune' added to the 'Frame align' section. It allows so slightly adjust up or down the position of the captured frame. To move it up, set a positive integer (1 to 20) in this field, and that number of extra steps will be performed after frame detection. To move it down, set it to a negative number (-1 to -20), and the photo-transistor threshold level used to decide a frame has been detected will be lowered accordingly. The 'move up' option has been well tested, the 'move down'  alternative still has to undergo additional tests (feedback is welcome).
+  * After a few days test, it seems automatic PT level algorithm is quite trustable: I can leave the scanner unattended for the full session, and have no surprises later. However, please take care that the 'Steps/Frame' value is well adjusted (10-20 steps below the real number of steps required to advance a frame) otherwise it wont work.
 * 2dn Oct 2023: 
   * Made automatic PT level optional: Can be enabled/disabled by double-clicking in the 'PT Level' spinbox
   * Some improvement done in the PT Level auto calculation in order to have a quicker reaction when changes in the film condition arrive
