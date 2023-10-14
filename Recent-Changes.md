@@ -1,3 +1,7 @@
+* 14th Oct 2023:
+  * Delivered a few bug fixes for the 'Scan speed' feature
+  * Changed the frame detection algorithm to be less strict; unexpectedly, seems to work better like this, captured frames are now more stable.
+    * As part of this change, the default number of steps required to advance one frame (overridden by the automatic calculation, but still required)  is not hardcoded anymore, instead it is calculated from the capstan diameter (hardcoded for mine, at 14.3 mm, but soon to be customizable from the UI). This is important as it is used to correct the runtime value in case the automatic calculation goes wrong.
 * 12th Oct 2023:
   * In the same lines as the automatic PT level control, I have added automatic calculation of steps per frame. Calculation is based on the average number of steps per frame for the last 32 frames (less than 2 sec). For the moment is seems to work fine, but still under observation, as physical factor (dust in capstan and pinch roller) might cause high variations in the number of steps required to advance one frame.
   * Also added control of the speed of the scanning process, via a spinbox in the UI (Scan Speed) that can be adjusted from 1 (slowest) to 10 (fastest). This was the user has more control on the process, being able to select a slower speed to have a better precision in frame positioning.
