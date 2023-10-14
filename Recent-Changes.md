@@ -1,5 +1,5 @@
 * 14th Oct 2023:
-  * Started one thread in 'Discussions' to see if there's anyone out there using this software
+  * Started one thread in '[Discussions](https://github.com/jareff-g/ALT-Scann8/discussions)' to see if there's anyone out there using this software
   * Delivered a few bug fixes for the 'Scan speed' feature
   * Changed the frame detection algorithm to be less strict; unexpectedly, seems to work better like this, captured frames are now more stable.
     * As part of this change, the default number of steps required to advance one frame (overridden by the automatic calculation, but still required)  is not hardcoded anymore, instead it is calculated from the capstan diameter (hardcoded for mine, at 14.3 mm, but soon to be customizable from the UI). This is important as it is used to correct the runtime value in case the automatic calculation goes wrong.
