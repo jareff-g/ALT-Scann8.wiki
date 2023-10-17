@@ -1,3 +1,5 @@
+* 17th Oct 2023: 
+  * UI Homogenisation. Changed widgets used in earlier versions (inspired by T-Scann 8) to spinboxes, as it is more in line with newer widgets that have to be modified in the same way.
 * 14th Oct 2023:
   * Started one thread in '[Discussions](https://github.com/jareff-g/ALT-Scann8/discussions)' to see if there's anyone out there using this software
   * Delivered a few bug fixes for the 'Scan speed' feature
