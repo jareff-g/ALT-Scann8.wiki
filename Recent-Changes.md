@@ -1,3 +1,5 @@
+* 26th Oct 2023:
+  * Rearranged code in Arduino and RPi Pico controllers to make them closer and facilitate future changes. __Not tested yet!__
 * 17th Oct 2023: 
   * UI Homogenisation. Changed widgets used in earlier versions (inspired by T-Scann 8) to spinboxes, as it is more in line with newer widgets that have to be modified in the same way.
 * 14th Oct 2023:
