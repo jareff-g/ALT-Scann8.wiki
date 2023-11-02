@@ -1,3 +1,10 @@
+* 2nd Nov 2023:
+  * Added 'manual scan' feature in experimental area. Can be useful as last resort in case you have a film fragment with damaged sprocket holes, as shown here: <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/2e853662-ecdc-406f-9d78-5ae5871b6a5b" width="150" height="200" align="center"> 
+    
+    Certainly to be used only for short fragments, as this is a heavy manual operation. The two buttons provided are:
+    * Advance: Makes the capstan move forward by 5 steps (to allow visual frame align)
+    * Snap: Takes a snapshot of the current image and moves to the next frame (more precisely, advances the capstan by the number of steps in the 'Steps/frame' value).
+
 * 26th Oct 2023:
   * Rearranged code in Arduino and RPi Pico controllers to make them closer and facilitate future changes. __Not tested yet!__
 * 17th Oct 2023: 
