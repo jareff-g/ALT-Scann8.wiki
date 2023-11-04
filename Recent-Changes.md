@@ -1,9 +1,17 @@
+* 4th Nov 2023:
+  * Changes 'Manual scan' to 'Damaged film'
+    * Added one more button for 'Manual scan' feature, to allow advancing frame by 5 or 20 steps 
+    * Added 'Boosted threshold' checkbox to allow 'degraded mode' auto scan of films with damaged holes; Frames alignment will not be perfect (too high) but can be masked to a certain extent using the 'fake fill' feature of AfterScan. Below you can see how th e'boosted threshold can help to handle damaged films (line in red is the PT Threshold, line in blue the actual PT level):
+
+Normal film: <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/218a20d5-2194-4959-945b-12d2ed82d5bf" width="400" height="300" align="center"> 
+Damaged film: <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/27bf4a5d-f8aa-443c-be53-724ce649260d" width="400" height="300" align="center"> 
+
 * 2nd Nov 2023:
   * Added 'manual scan' feature in experimental area. Can be useful as last resort in case you have a film fragment with damaged sprocket holes, as shown in the image below. Only for short fragments, as this is a heavy manual operation. The two buttons provided are:
     * Advance: Makes the capstan move forward by 5 steps (to allow visual frame align)
     * Snap: Takes a snapshot of the current image and moves to the next frame (more precisely, advances the capstan by the number of steps in the 'Steps/frame' value).
 
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/2e853662-ecdc-406f-9d78-5ae5871b6a5b" width="150" height="200" align="center"> 
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/9d0b9ab7-8fce-43b7-98d5-9ecb7220fb9b" width="200" height="150" align="center"> 
 
 * 26th Oct 2023:
   * Rearranged code in Arduino and RPi Pico controllers to make them closer and facilitate future changes. __Not tested yet!__
