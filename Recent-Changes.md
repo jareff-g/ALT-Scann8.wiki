@@ -4,6 +4,7 @@
     * Added 'Boosted threshold' checkbox to allow 'degraded mode' auto scan of films with damaged holes; Frames alignment will not be perfect (too high) but can be masked to a certain extent using the 'fake fill' feature of AfterScan. Below you can see how th e'boosted threshold can help to handle damaged films (line in red is the PT Threshold, line in blue the actual PT level):
 
 Normal film: <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/218a20d5-2194-4959-945b-12d2ed82d5bf" width="400" height="300" align="center"> 
+
 Damaged film: <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/27bf4a5d-f8aa-443c-be53-724ce649260d" width="400" height="300" align="center"> 
 
 * 2nd Nov 2023:
