@@ -1,3 +1,5 @@
+* 6th Nov 2023:
+  * Reintroduced the progressive speed slowdown when frame is about to be detected. It was removed a few weeks back, due to concerns about its effectiveness, however after additional tests I can confirm it helps to have a better frame positioning. To give users  choice, it is linked to the 'Scan speed' parameter, so that at the highest speed there will be no slowdown at all (so, less position accuracy). As the scan speed is reduced, the slowdown  will increase, providing more accuracy in the frame position, at the cost of a (slightly) lower speed.
 * 4th Nov 2023:
   * Changes 'Manual scan' to 'Damaged film'
     * Added one more button for 'Manual scan' feature, to allow advancing frame by 5 or 20 steps 
