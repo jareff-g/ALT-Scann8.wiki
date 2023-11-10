@@ -1,3 +1,8 @@
+* 10th Nov 2023:
+  * Split 'Fine tune' into two new values:
+    * 'Fine Tune': Set automatic PT Threshold to a value between 5% to 95% of the difference between the minimum and maximum Phototransistor reported values
+    * 'Extra steps': Perform between 0 and 20 additional steps after frame has been detected
+  * Remove 'Boosted threshold' in experimental area (same can be achieved by setting 'Auto PT Threshold' to 90%)
 * 6th Nov 2023:
   * Reintroduced the progressive speed slowdown when frame is about to be detected. It was removed a few weeks back, due to concerns about its effectiveness, however after additional tests I can confirm it helps to have a better frame positioning. To give users  choice, it is linked to the 'Scan speed' parameter, so that at the highest speed there will be no slowdown at all (so, less position accuracy). As the scan speed is reduced, the slowdown  will increase, providing more accuracy in the frame position, at the cost of a (slightly) lower speed.
 * 4th Nov 2023:
