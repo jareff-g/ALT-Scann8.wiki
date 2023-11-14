@@ -1,3 +1,8 @@
+* 14th Nov 2023:
+  * Added widget with integrated plotter displaying the level reported by photo-transistor. It can help to make a quick adjustment of the height of the photo-transistor without the need to fire up Arduino IDE. It is enabled with the -p command line switch. Due to the extra I2C traffic it generates, I recommend to use it only when required, as it slows down the whole processing.
+
+![Captura desde 2023-11-14 17-06-25](https://github.com/jareff-g/ALT-Scann8/assets/98735354/7c261b10-85bc-4224-843f-a48792f0f1ce)
+
 * 10th Nov 2023:
   * Split 'Fine tune' into two new values:
     * 'Fine Tune': Set automatic PT Threshold to a value between 5% to 95% of the difference between the minimum and maximum Phototransistor reported values
