@@ -1,5 +1,5 @@
 * 15th Nov 2023:
-  * Yet another take-up algorithm. This time it is simpler and like I have said before, should work properly in all conditions (small/big reels, scan at any speed, advance film forward).
+  * Yet another take-up algorithm. This time it is simpler and like I have said before, should work properly in all conditions (small/big reels, scan at any speed, advance film forward). I'm not using the latest traction switch from Torulf, but I think it should work fine also, otherwise let me know.
 * 14th Nov 2023:
   * Added widget with integrated plotter displaying the level reported by photo-transistor. It can help to make a quick adjustment of the height of the photo-transistor without the need to fire up Arduino IDE. It is enabled with the -p command line switch. Due to the extra I2C traffic it generates, I recommend to use it only when required, as it slows down the whole processing.
 
