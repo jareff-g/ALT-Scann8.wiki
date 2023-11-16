@@ -1,3 +1,6 @@
+* 16th Nov 2023:
+  * Auto-stop at the end of the reel. When there is no more film passing through the film gate, the scan process automatically stops.
+  * Would like to do the same for Rewind/FF, but without additional hardware seems not feasible.
 * 15th Nov 2023:
   * Yet another take-up algorithm. This time it is simpler and like I have said before, should work properly in all conditions (small/big reels, scan at any speed, advance film forward). I'm not using the latest traction switch from Torulf, but I think it should work fine also, otherwise let me know.
 * 14th Nov 2023:
