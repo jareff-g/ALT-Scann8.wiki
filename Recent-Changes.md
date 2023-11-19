@@ -1,3 +1,10 @@
+* 19th Nov 2023:
+  * Completed the 'HDR' (not really HDR) implementation started one year ago. 
+  * When enabling HDR (via 'HDR On' button) ALT-Scann8 will capture 4 snapshots for each frame, with different exposures, that can later be merged (using the bash script I just commited) in a single image with more details. A sample of the resulting video, compared to a standard scan, is copied below (I let you decide which is which).
+![Captura desde 2023-11-19 20-00-42](https://github.com/jareff-g/ALT-Scann8/assets/98735354/89bc70dc-f2aa-4fba-9e92-b98eca6936f9)
+  The problem with this new capture type is that it is terribly slow, increasing by a factor of 20 the standard scan time of ALT-Scann8, so for the moment I'll not integrate any dedicated processing in AfterScan. If you decide to use it, you can merge the frames using the 'MergeImage' bash script (windows conversion welcome) and then process the resulting frames with AfterScan as usual.
+
+    So, for the moment, this capture mode will not evolve much (maybe will try to optimize the exposures a bit), but I might give it a second look when I'll get my hands in a Raspberry Pi 5: In the presentation video from the RPi foundation they mentioned there could be a way to handle HDR with the RPi HD camera; If it does (nothing concrete yet), this could be a more reasonable alternative for this kind of capture.
 * 16th Nov 2023:
   * Auto-stop at the end of the reel. When there is no more film passing through the film gate, the scan process automatically stops.
   * Would like to do the same for Rewind/FF, but without additional hardware seems not feasible.
