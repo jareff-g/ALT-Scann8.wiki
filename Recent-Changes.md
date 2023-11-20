@@ -1,3 +1,7 @@
+* 20th Nov 2023: Some minor (but relevant) updates to yesterday's changes
+  * Change frame bracket from 10-150 ms to 0.9-56 ms (resulting merged image looks better)
+  * Change number of dry run shots from 9 to 4 (same results, tried with 3 but did not work). Not ALT-Scann8 can do 30 frames per minute in pseudo-HDR mode, instead of 10 with previous version.
+  * Added 'win.update()' calls to have more reactivity in the UI while processing HDR
 * 19th Nov 2023:
   * Completed the 'HDR' (not really HDR) implementation started one year ago. 
   * When enabling HDR (via 'HDR On' button) ALT-Scann8 will capture 4 snapshots for each frame, with different exposures, that can later be merged (using the bash script I just commited) in a more detailed image. A sample of the resulting video, compared to a standard scan, is copied below.
