@@ -1,6 +1,6 @@
 * 19th Nov 2023:
   * Completed the 'HDR' (not really HDR) implementation started one year ago. 
-  * When enabling HDR (via 'HDR On' button) ALT-Scann8 will capture 4 snapshots for each frame, with different exposures, that can later be merged (using the bash script I just commited) in a single image with more details. A sample of the resulting video, compared to a standard scan, is copied below.
+  * When enabling HDR (via 'HDR On' button) ALT-Scann8 will capture 4 snapshots for each frame, with different exposures, that can later be merged (using the bash script I just commited) in a more detailed image. A sample of the resulting video, compared to a standard scan, is copied below.
 ![Captura desde 2023-11-19 20-00-42](https://github.com/jareff-g/ALT-Scann8/assets/98735354/89bc70dc-f2aa-4fba-9e92-b98eca6936f9)
   The problem with this new capture type is that it is terribly slow, increasing by a factor of 20 the standard scan time of ALT-Scann8, so for the moment I'll not integrate any dedicated processing in AfterScan. If you decide to use it, you can merge the frames using the 'MergeImage' bash script (windows conversion welcome) and then process the resulting frames with AfterScan as usual.
 
