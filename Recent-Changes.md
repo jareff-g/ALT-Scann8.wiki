@@ -1,4 +1,5 @@
 * 20th Nov 2023: Some minor (but relevant) updates to yesterday's changes
+  * Uploaded video with a side by side comparison of a normal capture against a multi-exposure one. You can find it [here](https://youtu.be/9IuzHxam-iU).
   * Change frame bracket from 10-150 ms to 0.9-56 ms (resulting merged image looks better)
   * Change number of dry run shots from 9 to 4 (same results, tried with 3 but did not work). Not ALT-Scann8 can do 30 frames per minute in pseudo-HDR mode, instead of 10 with previous version.
   * Added 'win.update()' calls to have more reactivity in the UI while processing HDR
