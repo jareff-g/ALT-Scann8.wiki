@@ -58,7 +58,7 @@ Damaged film: <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/2
     * Advance: Makes the capstan move forward by 5 steps (to allow visual frame align)
     * Snap: Takes a snapshot of the current image and moves to the next frame (more precisely, advances the capstan by the number of steps in the 'Steps/frame' value).
 
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/9d0b9ab7-8fce-43b7-98d5-9ecb7220fb9b" width="200" height="150" align="center"> 
+      <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/9d0b9ab7-8fce-43b7-98d5-9ecb7220fb9b" width="200" height="150" align="center"> 
 
 * 26th Oct 2023:
   * Rearranged code in Arduino and RPi Pico controllers to make them closer and facilitate future changes. __Not tested yet!__
