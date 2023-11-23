@@ -4,7 +4,7 @@
   * Added dynamic maximum photo-transistor value to integrated plotter
   * Create new area with widgets to adjust multi-exposure parameters. All these parameters can be changed at any time during the scan (except the 'Activate' checkbox)
     * Active: Enables multi-exposure capture (replaces the 'HDR On' button)
-    * View x 4: Display preview with all 4 exposures, instead of second frame of each set (to facilitate adjustment of exposure bracket with the controls below)
+    * View x 4: Display preview with all 4 exposures (to facilitate adjustment of exposure bracket with the controls below), instead of second frame of each set as it does by default when working in this mode
     * Min exp: Lower exposure in the bracket
     * Man exp: Higher exposure in the bracket
     * Adjust bracket: Arrange exposure range relative to camera detected auto-exposure
