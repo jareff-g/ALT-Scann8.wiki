@@ -1,3 +1,18 @@
+* 23rd Nov 2023: Added changes to the way multi-exposure scan is managed
+  * Move focus control buttons to the right of 'Focus Zoom' button, to make space for new widgets
+  * Redistribute elements in expert area to allow inclusion of new widgets
+  * Added dynamic maximum photo-transistor value to integrated plotter
+  * Create new area with widgets to adjust multi-exposure parameters. All these parameters can be changed at any time during the scan (except the 'Activate' checkbox)
+    * Active: Enables multi-exposure capture (replaces the 'HDR On' button)
+    * View x 4: Display preview with all 4 exposures, instead of second frame of each set (to facilitate adjustment of exposure bracket with the controls below)
+    * Min exp: Lower exposure in the bracket
+    * Man exp: Higher exposure in the bracket
+    * Adjust bracket: Arrange exposure range relative to camera detected auto-exposure
+  * Below there is are two snapshots showing how the new controls allow for better exposure adjustment in multi-exposure capture mode (default multi-exposure bracket on the left, adjusted on the right):
+
+    <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/b1fd9e13-f6b2-4d6b-956c-929fa83cd425" width="400" height=auto align="center">
+    <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d8c7877e-9a04-4c64-8ba7-f156a7775457" width="400" height=auto align="center">
+
 * 20th Nov 2023: Some minor (but relevant) updates to yesterday's changes
   * Uploaded video with a side by side comparison of a normal capture against a multi-exposure one. You can find it [here](https://youtu.be/9IuzHxam-iU).
   * Change frame bracket from 10-150 ms to 0.9-56 ms (resulting merged image looks better)
