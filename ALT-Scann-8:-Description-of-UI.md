@@ -1,24 +1,48 @@
 ### Description of UI elements in ALT-Scann 8
 <p align="center">
-<img src="https://user-images.githubusercontent.com/98735354/208230952-d42f3e6d-1757-4104-8cae-d96873e6c9a9.png" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cd4ead81-a255-4c2f-8194-3cfaa13b1f7f" width="800" />
 </p>
 
 * **START Scan**: Initiates the film scanning process
 * **Target Folder**: Defines the folder where scanned frames will be stored
   * **New**: Creates a new folder in user's home folder
-  * **Existing**: Selects an existing folder
+  * **Existing**: Selects an existing folder. After selectign the folder, you have to enter the frame number where the scan process should continue
 * **Scanned frames**: Displays the sequential number of the frame being scanned. It also displayed the number of frames scanned per minute, calculation based in the last 60 seconds
-* **Film type**: Selects the type of film being scanned. R8 has bigger holes and smaller frames than S8 (details can be found in [Wikipedia](https://en.wikipedia.org/wiki/Super_8_film)
+* **Film type**: Selects the type of film being scanned. R8 has bigger holes and smaller frames than S8 (details can be found in [Wikipedia](https://en.wikipedia.org/wiki/Super_8_film))
 * **RPi Temp.**: Raspberry Pi's temperature
 * **Exit**: Terminates application (current settings are saved on exit, so that they can be -optionally- reloaded upon next start, to allow continuing at the same point in case of problems 
-* **Movie Forward**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped
+* **Movie Forward**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped. Real time display might be activated while the movie advances
 * **Single step**: Advances one frame
 * **Snapshot**: Takes a snapshot of the current frame, using a different file name pattern to avoid interfering with the scanned frame sequence
 * **'<<'** (Rewind): Rewinds the film, with the film routed via the upper path of T-Scann 8. ALT-Scann 8 will try to detect if film is still routed via the film gate, and block the operation in case it does. However, the detection mechanism is based in parameters that might vary for each scanner, so be ready to power down your scanner the first time you try this in case it doesn't work.
 * **'>>'** (Fast Forward): Same as previous point, but advancing the film. Same warning.
 * **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it.
-* **Negative image**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, not sure resulting images will look fine).
-* **Real time display ON**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not really usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
-* **Focus zoom**: Zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
+* **Negative image**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, as I do not have any, not sure resulting images will look fine)
+* **Real time display ON**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
+* **Focus zoom**: While real timne display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
+* **Focus control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
 
-**Note**: Current version of the code displays three additional buttons for functionalities (HDR, HQ, Turbo) that have not been completed, and probably never will. Please ignore them.
+### Expert mode
+Expert mode can be enabled with command line parameter '-e'
+
+* **Auto Exposure / White balance area**
+  * **Exposure**: Double clicking on this widget disables or enables automatic exposure. When disabled, manual adjustment of exposure value of the camera is allowed.
+  * **AWB Red/Blue**: Same as for the exposure, double clicking on this widget allows to enable/disable automatic white balance. When disabled, values for the red and blue gains of the camera can be manually set. 
+  * **Match margin**: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
+  * **Catch-up delay**: Can be selected when the corresponding value is in automatic mode (gray background). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
+
+* **Multi-exposure fusion**: These parameters allow to enable and control the multi-exposure capture mode (pseudo-HDR). **This mode causes the scanning process to be 20 times slower than the standard one**. This is due to the time the camera needs to adjust itself after each exposure change. As far as I can tell, not much to optimize here except finding a quicker (and probably more expensive) camera.
+  * **Active**: This checkbox enables the multi-exposure mode. Disabled while scan is ongoing to prevent accidental change. All other controls in this area can be changed during scanning, to allow dynamic adjustment depending on the scene
+  * **View X4**: In multi-exposure mode ALT-Scann8 takes 4 snapshots of each frame, which different exposures (within the bracket defined in the two parameters below). This checkbox makes ALT-Scan to display the preview as a mosaic with the four snapshots, instead of a single image. This helps to tune the bracket dynamically, while scan is ongoing
+  * **Lower exp.**: Lower value of the exposure bracket, in milliseconds
+  * **Higher exp.**: Higher value of the exposure bracket, in milliseconds
+  * **Adjust bracket**: Sets the lower/higher exposure values just explained so that the automatic exposition detected by the camera is in the middle. Obviously this is fully scene dependent and likely to continuously change, so should be used as a hint (possible automation here?)
+
+* **Frame align area**: These parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Since October 2023, both can be automatically calculated by ALT-Scann8, so no need to adjust them manually in most cases. If you face a specific case where automatic settings do not work, manual mode can be toggled by double clicking on the text box for each value. Anyhow below you can find a brief description of each field.
+  * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). 
+  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is big, it is better to adjust the filmgate, moving it to the left (moves the frame down) or to the right (moves it up).
+  * **PT Level**: Since the previous parameter (steps/frame) may not not be enough to precisely position the frame, this second parameter is used to achieve a more precise position. After the stepper motor has unconditionally advanced the number of steps defined by the previous parameter, the scanner will perform additional steps, checking after each step if the photo-transistor has reached the level indicated here; If it does, it will stop and take the snapshot, otherwise it will perform another step and check again. This parameter depends on multiple factors, among them the IR led and photo-transistors used in each specific scanner build, but also the film might have an influence.
+* **Speed / Quality**
+  * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest).
+  * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken.
+* **Plotter area**: Enabled with the '-p' command line parameter. Displays the photo-transistor level as detected by Arduino, with a dynamic value of the maximum value (last few seconds). This feature consume a lot ob bandwidth in the I2C bus between Raspberry Pi and Arduino, so enable only when required (to adjust the photo-transistor height, for example).
