@@ -1,5 +1,5 @@
 Welcome to the ALT-Scann8 wiki!
 
-- [ALT-Scann8Ñ Description of user interface](https://github.com/jareff-g/ALT-Scann8/wiki/ALT-Scann-8:-Description-of-UI)
+- [ALT-Scann8: Description of user interface](https://github.com/jareff-g/ALT-Scann8/wiki/ALT-Scann-8:-Description-of-UI)
 - [Recent changes](https://github.com/jareff-g/ALT-Scann8/wiki/Recent-Changes)
 - [T-Scann 8 Mods](https://github.com/jareff-g/ALT-Scann8/wiki/T%E2%80%90Scann-8-mods)
