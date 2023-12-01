@@ -1,4 +1,4 @@
-### Description of UI elements in ALT-Scann 8
+### Description of UI elements in ALT-Scann8
 <p align="center">
 <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cd4ead81-a255-4c2f-8194-3cfaa13b1f7f" width="800" />
 </p>
