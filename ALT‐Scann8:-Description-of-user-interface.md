@@ -1,6 +1,6 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cd4ead81-a255-4c2f-8194-3cfaa13b1f7f" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/e35e48d9-0441-4d1d-9522-bf0227d0d8e5" width="800" />
 </p>
 
 * **START Scan**: Initiates the film scanning process
@@ -37,6 +37,7 @@ Expert mode can be enabled with command line parameter '-e'
   * **Lower exp.**: Lower value of the exposure bracket, in milliseconds
   * **Higher exp.**: Higher value of the exposure bracket, in milliseconds
   * **Adjust bracket**: Sets the lower/higher exposure values just explained so that the automatic exposition detected by the camera is in the middle. Obviously this is fully scene dependent and likely to continuously change, so should be used as a hint (possible automation here?)
+  * **-/+**: Decrease/increase exposure bracket width (by modifying higher exposure value)
 
 * **Frame align area**: These parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Since October 2023, both can be automatically calculated by ALT-Scann8, so no need to adjust them manually in most cases. If you face a specific case where automatic settings do not work, manual mode can be toggled by double clicking on the text box for each value. Anyhow below you can find a brief description of each field.
   * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). 
@@ -45,4 +46,4 @@ Expert mode can be enabled with command line parameter '-e'
 * **Speed / Quality**
   * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest).
   * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken.
-* **Plotter area**: Enabled with the '-p' command line parameter. Displays the photo-transistor level as detected by Arduino, with a dynamic value of the maximum value (last few seconds). Useful when you need it but cannot/prefer not to launch Arduino IDE. However, this feature consume a lot of bandwidth in the I2C bus between Raspberry Pi and Arduino, so enable only when required (to adjust the photo-transistor height), otherwise it might impact performance.
+* **Plotter area**: Enabled with the '-p' command line parameter. Displays the photo-transistor level as detected by Arduino, with the value of the maximum value (for the last few seconds). Useful to adjust the photo-transistor height without requiring Arduino IDE. However, it might impact performance.
