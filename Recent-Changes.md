@@ -1,3 +1,4 @@
+* 5th Dec 2023: Fixed bug causing error on startup
 * 30th Nov 2023: Optimization of HDR capture + logging change (v1.8.2)
   * Changed the multi-exposure capture algorithm to avoid 25% of exposure catch-up dry run captures. This should speed up a bit multi-exposure captures (in my case, using a 60 ms exposure bracket, moved from 30 fpm to 35 fpm)
   * Most of logging.info statements should be logging debug. Changes them.
