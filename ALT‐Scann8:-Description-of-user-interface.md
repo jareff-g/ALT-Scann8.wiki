@@ -1,6 +1,6 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/e35e48d9-0441-4d1d-9522-bf0227d0d8e5" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d8ad6fe7-af59-41f2-a4f8-68a226d2b5bd" width="800" />
 </p>
 
 * **START Scan**: Initiates the film scanning process
@@ -26,8 +26,8 @@
 Expert mode can be enabled with command line parameter '-e'
 
 * **Auto Exposure / White balance area**
-  * **Exposure**: Double clicking on this widget disables or enables automatic exposure. When disabled, manual adjustment of exposure value of the camera is allowed.
-  * **AWB Red/Blue**: Same as for the exposure, double clicking on this widget allows to enable/disable automatic white balance. When disabled, values for the red and blue gains of the camera can be manually set. 
+  * **Exposure**: Clicking on this button disables or enables automatic exposure. When disabled, manual adjustment of exposure value of the camera is allowed.
+  * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to enable/disable automatic white balance. When disabled, values for the red and blue gains of the camera can be manually set. 
   * **Match margin**: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
   * **Catch-up delay**: Can be selected when the corresponding value is in automatic mode (gray background). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
 
@@ -36,12 +36,11 @@ Expert mode can be enabled with command line parameter '-e'
   * **View X4**: In multi-exposure mode ALT-Scann8 takes 4 snapshots of each frame, which different exposures (within the bracket defined in the two parameters below). This checkbox makes ALT-Scan to display the preview as a mosaic with the four snapshots, instead of a single image. This helps to tune the bracket dynamically, while scan is ongoing
   * **Lower exp.**: Lower value of the exposure bracket, in milliseconds
   * **Higher exp.**: Higher value of the exposure bracket, in milliseconds
-  * **Adjust bracket**: Sets the lower/higher exposure values just explained so that the automatic exposition detected by the camera is in the middle. Obviously this is fully scene dependent and likely to continuously change, so should be used as a hint (possible automation here?)
-  * **-/+**: Decrease/increase exposure bracket width (by modifying higher exposure value)
-
+  * **Bracket width**: Sets the width of the multi-exposure bracket
+  * **Auto bracket**: Alt-Scann8 will recalculate every 8 frames the bracket settings according to the automatic exposure reported by the camera, so that this exposure is in the middle of the bracket
 * **Frame align area**: These parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Since October 2023, both can be automatically calculated by ALT-Scann8, so no need to adjust them manually in most cases. If you face a specific case where automatic settings do not work, manual mode can be toggled by double clicking on the text box for each value. Anyhow below you can find a brief description of each field.
-  * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). 
-  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is big, it is better to adjust the filmgate, moving it to the left (moves the frame down) or to the right (moves it up).
+  * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). Click on the button to toggle the automatic calculation of this parameter
+  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is big, it is better to adjust the filmgate, moving it to the left (moves the frame down) or to the right (moves it up). Click on the button to toggle the automatic calculation of this parameter
   * **PT Level**: Since the previous parameter (steps/frame) may not not be enough to precisely position the frame, this second parameter is used to achieve a more precise position. After the stepper motor has unconditionally advanced the number of steps defined by the previous parameter, the scanner will perform additional steps, checking after each step if the photo-transistor has reached the level indicated here; If it does, it will stop and take the snapshot, otherwise it will perform another step and check again. This parameter depends on multiple factors, among them the IR led and photo-transistors used in each specific scanner build, but also the film might have an influence.
 * **Speed / Quality**
   * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). Please note that faster speeds might result in worse frame positioning. I recommend to start with 5 and test up and down from there if required.
