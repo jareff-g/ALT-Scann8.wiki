@@ -1,3 +1,4 @@
+* 9th Dec 2023: Added automatic multi-exposure bracket calculation. Every 8 frames the exposure bracket is recalculated based on the user defined bracket width,  and the automatic exposure reported by the camera. Also rearranged widgets for the new ones to fit, plus some other changes (more details in commit comment)
 * 5th Dec 2023: Fixed bug causing error on startup
 * 30th Nov 2023: Optimization of HDR capture + logging change (v1.8.2)
   * Changed the multi-exposure capture algorithm to avoid 25% of exposure catch-up dry run captures. This should speed up a bit multi-exposure captures (in my case, using a 60 ms exposure bracket, moved from 30 fpm to 35 fpm)
