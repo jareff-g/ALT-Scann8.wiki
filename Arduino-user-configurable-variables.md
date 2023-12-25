@@ -1,8 +1,0 @@
-__Update Oct 2023__: The two settings referred below are now automatically calculated, so no need to set them up manually. They can still be reverted to manual if needed (see Expert Mode wiki page).
-
-# Important settings that need adjustment
-Same as in the original version of T-Scann 8 software, and since no two scanners ar exactly the same, there are a couple of values that need to be adjusted for each specific scanner, and for each film type (R8/S8). Since in my experience these values might need to be adjusted on the fly (for example, in a transition from color film to B/W), I added them to the 'expert area' UI:
-- PT Level: Brightness level reported by photo-transistor to decide a film perforation has been detected
-- Steps/frame: Minimum number of steps the motor needs to advance before considering a new frame can be detected. Only after this number of steps have been performed the application will check the photo-transistor level to see if a hole has been detected
-
-__Warning__: For the settings concerning perforation detection, you might want to use Arduino IDE Serial plotter. In ALT-Scann 8 Arduino serial communication is disabled by default, so no graph will be plotted. In order to enable it you must set variable 'DebugState' to 'PT_Level' (the other two options require Serial Monitor to be opened in Arduino IDE, and are intended to provide debug info only useful during development). In order to facilite calibration of the 'PT Level' value above, the live readout of the photo-transistor is provided while the 'Unlock reels' button is activated. This way you can move the film back and forth, and then move the photo-transistor up and down (using the screw) to decide with 'PT Level' value should be used for a specific film.
