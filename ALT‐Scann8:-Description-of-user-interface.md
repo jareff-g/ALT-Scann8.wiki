@@ -1,6 +1,6 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d8ad6fe7-af59-41f2-a4f8-68a226d2b5bd" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/489e84e2-c68a-4f47-aec0-e1a82198cc15" width="800" />
 </p>
 
 * **START Scan**: Initiates the film scanning process
