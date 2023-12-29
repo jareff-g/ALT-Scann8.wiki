@@ -1,6 +1,6 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/489e84e2-c68a-4f47-aec0-e1a82198cc15" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/740b8437-27b4-4877-8310-6fa8ddbe62d8" width="800" />
 </p>
 
 * **START Scan**: Initiates the film scanning process
@@ -8,6 +8,14 @@
   * **New**: Creates a new folder in user's home folder
   * **Existing**: Selects an existing folder. After selectign the folder, you have to enter the frame number where the scan process should continue
 * **Scanned frames**: Displays the sequential number of the frame being scanned. It also displayed the number of frames scanned per minute, calculation based in the last 60 seconds
+* **Frames to go**: If you enter the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per rell depending on reel diameter and film type:
+  | Reel diam. | Frames 8mm | Frames S8 |
+  | -------- | -------- | -------- |
+  | 7,6 cm | 4150 | 3500 |
+  | 10,2 cm | 8300 | 7000 |
+  | 13 cm | 16600 | 14000 |
+  | 15 cm | 24900 | 21000 |
+  | 18 cm | 33200 | 28000 |
 * **Film type**: Selects the type of film being scanned. R8 has bigger holes and smaller frames than S8 (details can be found in [Wikipedia](https://en.wikipedia.org/wiki/Super_8_film))
 * **RPi Temp.**: Raspberry Pi's temperature
 * **Exit**: Terminates application (current settings are saved on exit, so that they can be -optionally- reloaded upon next start, to allow continuing at the same point in case of problems 
