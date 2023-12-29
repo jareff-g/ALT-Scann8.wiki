@@ -1,3 +1,13 @@
+* 29th Dec 2023: New widget in UI to estimate remaining scanning time. You have to enter the remaining number of frames to be scanned (can be done at the start, or at any time during the scan) and the remaining time will be calculated according to the current scan speed. Below you have an average of the number of frames in a reel, depending on the reel diameter and film type:
+
+  | Reel diam. | #Frames 8mm | #Frames S8 |
+  | -------- | -------- | -------- |
+  | 7,6 cm | 4150 | 3500 |
+  | 10,2 cm | 8300 | 7000 |
+  | 13 cm | 16600 | 14000 |
+  | 15 cm | 24900 | 21000 |
+  | 18 cm | 33200 | 28000 |
+
 * 9th Dec 2023: Added automatic multi-exposure bracket calculation. Every 8 frames the exposure bracket is recalculated based on the user defined bracket width,  and the automatic exposure reported by the camera. Also rearranged widgets for the new ones to fit, plus some other changes (more details in commit comment)
 * 5th Dec 2023: Fixed bug causing error on startup
 * 30th Nov 2023: Optimization of HDR capture + logging change (v1.8.2)
