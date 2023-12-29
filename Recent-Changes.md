@@ -1,3 +1,4 @@
+* 29th Dec 2023: In Multi-exposure mode, use 3 exposures instead of 4. Can be easily changed to 5 by modifying the variable hdr_num_steps. Current version of AfterScan (commit of today) should be able to handle anything between 2 and 5 exposures (**not tested yet**).
 * 29th Dec 2023: New widget in UI to estimate remaining scanning time. You have to enter the remaining number of frames to be scanned (can be done at the start, or at any time during the scan) and the remaining time will be calculated according to the current scan speed. Below you have an average of the number of frames in a reel, depending on the reel diameter and film type:
 
   | Reel diam. | #Frames 8mm | #Frames S8 |
