@@ -41,7 +41,7 @@ Expert mode can be enabled with command line parameter '-e'
 
 * **Multi-exposure fusion**: These parameters allow to enable and control the multi-exposure capture mode (pseudo-HDR). **This mode causes the scanning process to be 20 times slower than the standard one**. This is due to the time the camera needs to adjust itself after each exposure change. As far as I can tell, not much to optimize here except finding a quicker (and probably more expensive) camera.
   * **Active**: This checkbox enables the multi-exposure mode. Disabled while scan is ongoing to prevent accidental change. All other controls in this area can be changed during scanning, to allow dynamic adjustment depending on the scene
-  * **View X4**: In multi-exposure mode ALT-Scann8 takes 4 snapshots of each frame, which different exposures (within the bracket defined in the two parameters below). This checkbox makes ALT-Scan to display the preview as a mosaic with the four snapshots, instead of a single image. This helps to tune the bracket dynamically, while scan is ongoing
+  * **View X4**: In multi-exposure mode ALT-Scann8 takes 3 snapshots of each frame, which different exposures (within the bracket defined in the two parameters below). This checkbox makes ALT-Scan to display the preview as a mosaic with the three snapshots, instead of a single image. This helps to tune the bracket dynamically, while scan is ongoing
   * **Lower exp.**: Lower value of the exposure bracket, in milliseconds
   * **Higher exp.**: Higher value of the exposure bracket, in milliseconds
   * **Bracket width**: Sets the width of the multi-exposure bracket
