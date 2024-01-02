@@ -53,6 +53,6 @@
 
 ### Experimental mode
 Expert mode can be enabled with command line parameter '-x'
-* ** Sharpness**: Defines the sharpness of the camera at PiCamera2 level
+* **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
 * **RW/FF speed**: Sets the speed of rewind/fast forward operation
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allos you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
