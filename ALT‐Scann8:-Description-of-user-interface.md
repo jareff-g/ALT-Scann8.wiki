@@ -1,6 +1,6 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/740b8437-27b4-4877-8310-6fa8ddbe62d8" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/22d14343-8aae-4b67-b700-3929df408fdc" width="800" />
 </p>
 
 * **START Scan**: Initiates the film scanning process
@@ -53,6 +53,8 @@
 
 ### Experimental mode
 Expert mode can be enabled with command line parameter '-x'
+* **HQ On**: Captures each frame using the raw stream provided by PiCamera2 which, in theory, should provide higher resolution. This was included in the earlier versions of ALT-Scann8 but has never been tested
+* **Turbo On**: Captures each frame using the video stream provided by PiCamera2 which, in theory, should be faster. This was included in the earlier versions of ALT-Scann8 but has never been tested
 * **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
 * **RW/FF speed**: Sets the speed of rewind/fast forward operation
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allos you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
