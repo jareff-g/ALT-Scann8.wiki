@@ -29,10 +29,6 @@
 * **Real time display ON**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
 * **Focus zoom**: While real timne display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
 * **Focus control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
-
-### Expert mode
-Expert mode can be enabled with command line parameter '-e'
-
 * **Auto Exposure / White balance area**
   * **Exposure**: Clicking on this button disables or enables automatic exposure. When disabled, manual adjustment of exposure value of the camera is allowed.
   * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to enable/disable automatic white balance. When disabled, values for the red and blue gains of the camera can be manually set. 
@@ -54,3 +50,9 @@ Expert mode can be enabled with command line parameter '-e'
   * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). Please note that faster speeds might result in worse frame positioning. I recommend to start with 5 and test up and down from there if required.
   * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken.
 * **Plotter area**: Enabled with the '-p' command line parameter. Displays the photo-transistor level as detected by Arduino, with the value of the maximum value (for the last few seconds). Useful to adjust the photo-transistor height without requiring Arduino IDE. However, it might impact performance.
+
+### Experimental mode
+Expert mode can be enabled with command line parameter '-x'
+* ** Sharpness**: Defines the sharpness of the camera at PiCamera2 level
+* **RW/FF speed**: Sets the speed of rewind/fast forward operation
+* **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allos you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
