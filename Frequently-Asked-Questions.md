@@ -11,44 +11,144 @@ Table of Contents:
   * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
   * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) after one big reel has been scanned, to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan). Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
 
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
-a
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
+This is a test
+
 
 #### <a name="question-2"></a> Question 2
 This is a test
