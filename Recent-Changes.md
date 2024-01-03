@@ -1,8 +1,9 @@
+* 3rd Dec 2023: Added a [FAQ page](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions) in the Wiki
 * 2nd Dec 2024: ALT-Scann 1.8.16
-- Disk space is now monitored during scan. If less than 500MB remain, scan process stops, to allow doing some cleanup, and prevent app crashing, and losing progress. This brings an additional dependency ('psutil'), that needs to be installed in your PC
-- Couple of changes in Arduino
-  - Reels are now unlocked by default, they are engage only when needed. 'Unlock reels' is retained for now, but the idea is to remove it since it should not be useful any more
-  - New button to perform 'slow backward'. This is only available in experimental mode since it requires manual operation (reel A needs to be moved manually to collect outgoing film). Can be useful in some situations, as I found myself manually moving the capstan back to go back to a frame already passed by
+  - Disk space is now monitored during scan. If less than 500MB remain, scan process stops, to allow doing some cleanup, and prevent app crashing, and losing progress. This brings an additional dependency ('psutil'), that needs to be installed in your PC
+  - Couple of changes in Arduino
+    - Reels are now unlocked by default, they are engage only when needed. 'Unlock reels' is retained for now, but the idea is to remove it since it should not be useful any more
+    - New button to perform 'slow backward'. This is only available in experimental mode since it requires manual operation (reel A needs to be moved manually to collect outgoing film). Can be useful in some situations, as I found myself manually moving the capstan back to go back to a frame already passed by
 * 2nd Dec 2024: ALT-Scann 1.8.15
   - Removed code supporting PiCamera legacy
   - Real-Time display now shows the same image that the one being captured. Plus. When zooming in, the view can be moved right to the edges of the image
