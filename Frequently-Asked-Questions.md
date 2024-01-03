@@ -3,6 +3,7 @@ Table of Contents:
 * [Question 2](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-2): Auto Exposure / White balance: What is the meaning of Catch-up delay/Match margin?
 * [Question 3](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-3): What is the stabilization delay?
 * [Question 4](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-4): Should I use automatic white balance?
+* [Question 5](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-5): Which other components (python or otherwise) are required to run ALT-Scann8?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -29,3 +30,14 @@ Table of Contents:
 **Q:** Should I use automatic white balance?
 
 **A:** I'm no expert in photography, but from what I have found on the internet it seems using automatic white balance is not a good idea, as colors might get distorted. It seems that for the Raspberry Pi camera T-Scann8 uses the value of 2.2 for both the blue and red channels give a good result, but then I might be wrong.  If you have better info on this topic please let me know.
+***
+#### <a name="question-5"></a> Question 5
+
+**Q:** Which other components (python or otherwise) are required to run ALT-Scann8?
+
+**A:** In order to run ALT-Scann8 you need to install, at least (there might be others), the following components (these are the package names in Linux, in Windows or MacOS might be different):
+  * python3-tk
+  * python3-pil.imagetk 
+  * python3-numpy
+  * python3-psutil
+***
