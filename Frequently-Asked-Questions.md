@@ -1,6 +1,6 @@
 Table of Contents:
-* [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues
-* [Question 2](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-2): Auto Exposure / White balance - Catch-up delay/Match margin
+* [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues, what are the causes?
+* [Question 2](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-2): Auto Exposure / White balance: What is the meaning of Catch-up delay/Match margin?
 ***
 #### <a name="question-1"></a> Question 1
 
