@@ -1,3 +1,4 @@
+* 3rd Jan 2024: Added a link to the [ALT-Scann8 Discord server](https://discord.gg/gJmNvHcQ) in the project Readme
 * 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions) in the Wiki
 * 2nd Dec 2024: ALT-Scann 1.8.16
   - Disk space is now monitored during scan. If less than 500MB remain, scan process stops, to allow doing some cleanup, and prevent app crashing, and losing progress. This brings an additional dependency ('psutil'), that needs to be installed in your PC
