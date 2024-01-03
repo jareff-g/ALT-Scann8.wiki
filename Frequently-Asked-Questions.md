@@ -1,6 +1,7 @@
 Table of Contents:
 * [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues, what are the causes?
 * [Question 2](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-2): Auto Exposure / White balance: What is the meaning of Catch-up delay/Match margin?
+* [Question 3](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-3): What is the stabilization delay?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -17,3 +18,8 @@ Table of Contents:
 **A:** When using automatic exposure, and/or automatic White balance, the HQ camera needs some adaptation time before adapting to the new auto-detected setting. At this point you have two choices:
   * Not enabling 'catch-up delay': In this case the frame will be captured immediately, before the camera had a chance to adapt itself to the new conditions (of exposure/white balance). So the captured frame (or few frames after that) might not be well exposed, or have the right white balance level. The camera will eventually settle on the new settings, and after a few frames captured images will be good again (unless the conditions of the film change again).
   * Enabling 'catch-up delay': In this case, before capturing the frame, ALT-Scann8 will wait until the camera adapts itself to the new detected conditions. Since in some cases this might slow down the process too much, you can use 'Match margin' to allow some flexibility. when 'Match margin' is zero, there is no tolerance: ALT-Scann8 will wait until the camera values (for exposure/WB) totally stabilize. Increasing the value from zero up to 100%, will allow a flexibility margin causing it to wait until a fraction of match is achieved (with 100% being the most permissive).
+***
+#### <a name="question-3"></a> Question 3
+**Q:** What is the purpose of the 'stabilization delay'?
+
+**A:** When the scanner moves the film to reach the next frame, it is good, before capturing it, to wait for a short while so that vibrations derived from the scanner moving parts disappear. Normally 80 to 100 ms should be enough, but might need to be tuned for each particular scanner.
