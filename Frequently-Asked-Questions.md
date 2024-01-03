@@ -1,0 +1,11 @@
+Table of Contents:
+* Question 1: Frame alignment issues
+***
+Question 1#question-1
+
+**Q:** While scanning, the frames are usually misaligned so that a full frame is not captured inside the image. What could be the reason?
+
+**A:** There are several possible causes for this, listed below:
+  * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which migth increase the tension a bit) but still the best solution is to install a capstan.
+  * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
+  * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) after one big reel has been scanned, to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan). Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
