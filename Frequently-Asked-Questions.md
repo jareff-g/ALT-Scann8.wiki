@@ -2,7 +2,7 @@ Table of Contents:
 * [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues, what are the causes?
 * [Question 2](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-2): Auto Exposure / White balance: What is the meaning of Catch-up delay/Match margin?
 * [Question 3](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-3): What is the stabilization delay?
-* [Question 4](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-4): Should I use the automatic white balance?
+* [Question 4](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-4): Should I use automatic white balance?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -26,6 +26,6 @@ Table of Contents:
 **A:** When the scanner moves the film to reach the next frame, it is good, before capturing it, to wait for a short while so that vibrations derived from the scanner moving parts disappear. Normally 80 to 100 ms should be enough, but might need to be tuned for each particular scanner.
 ***
 #### <a name="question-4"></a> Question 4
-**Q:** Should I use the automatic white balance?
+**Q:** Should I use automatic white balance?
 
 **A:** I'm no expert in photography, but from what I have found on the internet it seems using automatic white balance is not a good idea, as colors might get distorted. It seems that for the Raspberry Pi camera T-Scann8 uses the value of 2.2 for both the blue and red channels give a good result, but then I might be wrong.  If you have better info on this topic please let me know.
