@@ -1,7 +1,7 @@
 Table of Contents:
-* Question 1: Frame alignment issues
+* [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues
 ***
-Question 1#question-1
+Question 1{#question-1}
 
 **Q:** While scanning, the frames are usually misaligned so that a full frame is not captured inside the image. What could be the reason?
 
