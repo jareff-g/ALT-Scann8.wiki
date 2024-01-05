@@ -1,3 +1,4 @@
+* 5th Jan 2024: Fixed bug (caused by recent UI rearrangement) preventing scan process to start
 * 3rd Jan 2024: Added a link to the [ALT-Scann8 Discord server](https://discord.gg/gJmNvHcQ) in the project Readme
 * 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions) in the Wiki
 * 2nd Dec 2024: ALT-Scann 1.8.16
