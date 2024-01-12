@@ -4,6 +4,7 @@ Table of Contents:
 * [Question 3](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-3): What is the stabilization delay?
 * [Question 4](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-4): Should I use automatic white balance?
 * [Question 5](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-5): Which other components (python or otherwise) are required to run ALT-Scann8?
+* [Question 6](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-6): Is it a good idea alter the position of the camera while scanning?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -40,4 +41,10 @@ Table of Contents:
   * python3-pil.imagetk 
   * python3-numpy
   * python3-psutil
+***
+#### <a name="question-6"></a> Question 6
+
+**Q:** Is it a good idea alter the position of the camera while scanning?
+
+**A:** No, it isn't. While scanning a film, it is very important not to alter teh position of the camera in any way, otherwise it will cause problems later on in AfterScan to stabilize and crop the film.  
 ***
