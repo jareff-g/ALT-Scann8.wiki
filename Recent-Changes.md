@@ -1,3 +1,6 @@
+* 13th Jan 2024: ALT-Scann 1.8.21
+  - Increased top limit of HDR bracket from 200 to 400 ms
+  - Again, take-up algorithm reviewed to make it work as intended. This time a major flaw has been identified that was causing take-up reel to act erratically, especially when changing scan speed. Now it should be more consistent, making the take-up action independent is scan process. Still, tension is kept to a minimum intentionally, so pinch roller is still strongly recommended (i.e. mandatory) with ALT-Scann8
 * 5th Jan 2024: Fixed bug (caused by recent UI rearrangement) preventing scan process to start
 * 3rd Jan 2024: Added a link to the [ALT-Scann8 Discord server](https://discord.gg/gJmNvHcQ) in the project Readme
 * 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions) in the Wiki
