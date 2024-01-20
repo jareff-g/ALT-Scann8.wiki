@@ -1,15 +1,21 @@
-* 13th Jan 2024: ALT-Scann 1.8.21
+* 20th Jan 2023: ALT-Scann8 1.8.25: Implemented small-screen mode
+  - Added 'small window' mode to allow usage with lower resolutions (use -1 command line parameter)
+  - Also rearranged widgets to make them better fit in a smaller space
+  - Blocked update of some widgets when not in expert mode: Default (simple UI) mode works again, expert mode is no longer the default (use 
+-e command line parameter to enable it)
+  - Allow HDR bracket up to 400ms (vs 200 before)
+* 13th Jan 2024: ALT-Scann8 1.8.21
   - Increased top limit of HDR bracket from 200 to 400 ms
   - Again, take-up algorithm reviewed to make it work as intended. This time a major flaw has been identified that was causing take-up reel to act erratically, especially when changing scan speed. Now it should be more consistent, making the take-up action independent is scan process. Still, tension is kept to a minimum intentionally, so pinch roller is still strongly recommended (i.e. mandatory) with ALT-Scann8
 * 5th Jan 2024: Fixed bug (caused by recent UI rearrangement) preventing scan process to start
 * 3rd Jan 2024: Added a link to the [ALT-Scann8 Discord server](https://discord.gg/gJmNvHcQ) in the project Readme
 * 3rd Jan 2024: Added a [FAQ page](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions) in the Wiki
-* 2nd Dec 2024: ALT-Scann 1.8.16
+* 2nd Dec 2024: ALT-Scann8 1.8.16
   - Disk space is now monitored during scan. If less than 500MB remain, scan process stops, to allow doing some cleanup, and prevent app crashing, and losing progress. This brings an additional dependency ('psutil'), that needs to be installed in your PC
   - Couple of changes in Arduino
     - Reels are now unlocked by default, they are engage only when needed. 'Unlock reels' is retained for now, but the idea is to remove it since it should not be useful any more
     - New button to perform 'slow backward'. This is only available in experimental mode since it requires manual operation (reel A needs to be moved manually to collect outgoing film). Can be useful in some situations, as I found myself manually moving the capstan back to go back to a frame already passed by
-* 2nd Dec 2024: ALT-Scann 1.8.15
+* 2nd Dec 2024: ALT-Scann8 1.8.15
   - Removed code supporting PiCamera legacy
   - Real-Time display now shows the same image that the one being captured. Plus. When zooming in, the view can be moved right to the edges of the image
 * 30th Dec 2023: ALT-Scann8 1.8.11. HDR exposure bracket reformulated so that the automatic exposure reported by the HD camera is always in the middle of the bracket (as long as possible, if AE reported is too low it might not be). Only tested with 3 exposures, if you use 5 and detect any problem, please open an [issue](https://github.com/jareff-g/ALT-Scann8/issues).
