@@ -1,7 +1,9 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/22d14343-8aae-4b67-b700-3929df408fdc" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/690d9df3-d568-4dd3-9046-97dee49b1eab" width="800" />
 </p>
+![image](https://github.com/jareff-g/ALT-Scann8/assets/98735354/690d9df3-d568-4dd3-9046-97dee49b1eab)
+
 
 * **START Scan**: Initiates the film scanning process
 * **Target Folder**: Defines the folder where scanned frames will be stored
