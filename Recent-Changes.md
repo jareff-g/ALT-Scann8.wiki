@@ -1,3 +1,4 @@
+* 20th Jan 2024: ALT-Scann8 1.8.30: Added tooltips
 * 20th Jan 2023: ALT-Scann8 1.8.25: Implemented small-screen mode
   - Added 'small window' mode to allow usage with lower resolutions (use -1 command line parameter)
   - Also rearranged widgets to make them better fit in a smaller space
