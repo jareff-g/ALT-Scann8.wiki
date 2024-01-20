@@ -59,4 +59,5 @@ Expert mode can be enabled with command line parameter '-x'
 * **Turbo On**: Captures each frame using the video stream provided by PiCamera2 which, in theory, should be faster. This was included in the earlier versions of ALT-Scann8 but has never been tested
 * **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
 * **RW/FF speed**: Sets the speed of rewind/fast forward operation
-* **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allos you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
+* **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
+* **Movie backwards**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
