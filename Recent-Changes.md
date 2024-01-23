@@ -1,3 +1,8 @@
+* 23rd Jan 2023: ALT-Scann 1.8.31
+  * 'HQ On' Button: Activate capture in full-res (4056, 3040) when selecting this one
+  * Remove (hide) 'Turbo On' button as it doesn't seem to have any effect on the capture speed
+  * Better tooltip positioning to minimize conflicts with mouse cursor
+  * Make sure tooltips are not off-screen (when window is on the extreme right of the screen)
 * 20th Jan 2024: ALT-Scann8 1.8.30: Added tooltips
 * 20th Jan 2023: ALT-Scann8 1.8.25: Implemented small-screen mode
   - Added 'small window' mode to allow usage with lower resolutions (use -1 command line parameter)
