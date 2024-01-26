@@ -1,13 +1,12 @@
-* 26th Jan 2024: ALT-Scann8 1.8.33
-  * Improved some logging
+* 26th Jan 2024: ALT-Scann8 1.8.33 - This version bring a couple of important fixes on Arduino side that should allow the scanner to operate at higher speeds without stability problems
   * Add 'video time' in current frame box
   * Prevent drawing in the top 15 pixels of plotter area
   * Better adjust of R8 hole markers
-  * Bugfix: Add fixed margin (20%) to auto PT level to prevent frame skipping when 'fine tune' is set to the minimum
-  * Bugfix: Scan process terminated when delay due to skipped Arduino command was too lon
+  * Bugfix: Scan process terminated when delay due to skipped Arduino command was too long
   * in Arduino (1.0.2)
     * Auto-stop at end of reel when doing film forward (not yet working)
-    * Bugfix: While scanning, sometimes an extra snapshot was taken whiel the film was moving. This is nto corrected
+    * Bugfix: While scanning, sometimes an extra snapshot was taken while the film was moving. This is now corrected
+    * Bugfix: Enforce a minimum margin when detection PT level
 * 23rd Jan 2023: ALT-Scann 1.8.31
   * 'HQ On' Button: Activate capture in full-res (4056, 3040) when selecting this one
   * Remove (hide) 'Turbo On' button as it doesn't seem to have any effect on the capture speed
