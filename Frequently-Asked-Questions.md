@@ -49,7 +49,7 @@ Table of Contents:
 
 **A:** No, it isn't. While scanning a film, it is very important not to alter teh position of the camera in any way, otherwise it will cause problems later on in AfterScan to stabilize and crop the film.  
 ***
-#### <a name="question-6"></a> Question 7
+#### <a name="question-7"></a> Question 7
 
 **Q:** Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low. What could be the cause?
 
