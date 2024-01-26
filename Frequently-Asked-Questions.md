@@ -5,6 +5,7 @@ Table of Contents:
 * [Question 4](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-4): Should I use automatic white balance?
 * [Question 5](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-5): Which other components (python or otherwise) are required to run ALT-Scann8?
 * [Question 6](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-6): Is it a good idea alter the position of the camera while scanning?
+* [Question 7](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-7): Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low. What could be the cause?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -47,4 +48,11 @@ Table of Contents:
 **Q:** Is it a good idea alter the position of the camera while scanning?
 
 **A:** No, it isn't. While scanning a film, it is very important not to alter teh position of the camera in any way, otherwise it will cause problems later on in AfterScan to stabilize and crop the film.  
+***
+#### <a name="question-6"></a> Question 7
+
+**Q:** Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low. What could be the cause?
+
+**A:** Clean the movie before scanning it. I have not investigated this further but when I have experienced this problem, cleaning* the film always solved the issue. I guess there might be some dust in the film holes that prevent the phoro-transistor from properly detecting the UV light. 
+  * I clean my films with isopropanol 99.9%, as I have not found any specialized product to do this. I was initially afraid it could damage the films but, after a few tests with unimportant films, I decide to proceed with it, and so far no damage has been noticed.
 ***
