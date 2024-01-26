@@ -54,5 +54,5 @@ Table of Contents:
 **Q:** Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
 
 **A:** Clean the movie before scanning it. I have not investigated this further but when I have experienced this problem, cleaning* the film always solved the issue. I guess there might be some dust in the film holes that prevent the phoro-transistor from properly detecting the UV light. 
-  * I clean my films with isopropanol 99.9%, as I have not found any specialized product to do this. I was initially afraid it could damage the films but, after a few tests with unimportant films, I decide to proceed with it, and so far no damage has been noticed.
+  * Personally I clean my films with isopropanol 99.9%, as I have not found any specialized product to do this. I was initially afraid it could damage the films but, after a few tests with unimportant films, I decide to proceed with it, and so far no damage has been noticed. This does not mean I recommend this cleaning method, if you decide to use it for your films, it is your decision.
 ***
