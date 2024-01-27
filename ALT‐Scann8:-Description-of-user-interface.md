@@ -3,12 +3,15 @@
 <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/087bf4ba-6d87-4cb7-9357-f2b2a5d3578f" width="800" />
 </p>
 
+* **Exit**: Terminates application (current settings are saved on exit, so that they can be reloaded upon next start, to allow resuming work at the same point
 * **START Scan**: Initiates the film scanning process
 * **Target Folder**: Defines the folder where scanned frames will be stored
   * **New**: Creates a new folder in user's home folder
-  * **Existing**: Selects an existing folder. After selectign the folder, you have to enter the frame number where the scan process should continue
-* **Scanned frames**: Displays the sequential number of the frame being scanned. It also displayed the number of frames scanned per minute, calculation based in the last 60 seconds
-* **Frames to go**: If you enter the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per rell depending on reel diameter and film type:
+  * **Existing**: Selects an existing folder. After selecting the folder, you will be asked for the frame number where the scan process should start (in case the folder already contains frames scanned previously)
+* **Scanned frames**: Displays the sequential number of the frame being scanned. It also displays:
+  * The number of frames scanned per minute, calculation based in the last 60 seconds
+  * The timestamp of the current frame since the start of the scan (basically converting the number of scanned frames to time, accounting for the film type)
+* **Frames to go**: If you enter here the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per rell depending on reel diameter and film type:
   | Reel diam. | Frames 8mm | Frames S8 |
   | -------- | -------- | -------- |
   | 7,6 cm | 4150 | 3500 |
@@ -18,22 +21,19 @@
   | 18 cm | 33200 | 28000 |
 * **Film type**: Selects the type of film being scanned. R8 has bigger holes and smaller frames than S8 (details can be found in [Wikipedia](https://en.wikipedia.org/wiki/Super_8_film))
 * **RPi Temp.**: Raspberry Pi's temperature
-* **Exit**: Terminates application (current settings are saved on exit, so that they can be -optionally- reloaded upon next start, to allow continuing at the same point in case of problems 
 * **Movie Forward**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped. Real time display might be activated while the movie advances
-* **Single step**: Advances one frame
-* **Snapshot**: Takes a snapshot of the current frame, using a different file name pattern to avoid interfering with the scanned frame sequence
 * **'<<'** (Rewind): Rewinds the film, with the film routed via the upper path of T-Scann 8. ALT-Scann 8 will try to detect if film is still routed via the film gate, and block the operation in case it does. However, the detection mechanism is based in parameters that might vary for each scanner, so be ready to power down your scanner the first time you try this in case it doesn't work.
 * **'>>'** (Fast Forward): Same as previous point, but advancing the film. Same warning.
-* **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it.
 * **Negative image**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, as I do not have any, not sure resulting images will look fine)
+* **HQ On**: Captures each frame using the highest resolution supported by the Raspberry Pi HQ. Not sure it will provide more detail given the size of the film
 * **Real time display ON**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
-* **Focus zoom**: While real timne display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
+* **Focus zoom**: While real time display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
 * **Focus control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
 * **Auto Exposure / White balance area**
-  * **Exposure**: Clicking on this button disables or enables automatic exposure. When disabled, manual adjustment of exposure value of the camera is allowed.
-  * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to enable/disable automatic white balance. When disabled, values for the red and blue gains of the camera can be manually set. 
+  * **Exposure**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
+  * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
   * **Match margin**: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
-  * **Catch-up delay**: Can be selected when the corresponding value is in automatic mode (gray background). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
+  * **Catch-up delay**: Can be selected when the corresponding value is in automatic mode (green background button). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
 
 * **Multi-exposure fusion**: These parameters allow to enable and control the multi-exposure capture mode (pseudo-HDR). **This mode causes the scanning process to be 20 times slower than the standard one**. This is due to the time the camera needs to adjust itself after each exposure change. As far as I can tell, not much to optimize here except finding a quicker (and probably more expensive) camera.
   * **Active**: This checkbox enables the multi-exposure mode. Disabled while scan is ongoing to prevent accidental change. All other controls in this area can be changed during scanning, to allow dynamic adjustment depending on the scene
@@ -44,18 +44,17 @@
   * **Auto bracket**: Alt-Scann8 will recalculate every 8 frames the bracket settings according to the automatic exposure reported by the camera, so that this exposure is in the middle of the bracket
 * **Frame align area**: These parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Since October 2023, both can be automatically calculated by ALT-Scann8, so no need to adjust them manually in most cases. If you face a specific case where automatic settings do not work, manual mode can be toggled by double clicking on the text box for each value. Anyhow below you can find a brief description of each field.
   * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). Click on the button to toggle the automatic calculation of this parameter
-  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is big, it is better to adjust the filmgate, moving it to the left (moves the frame down) or to the right (moves it up). Click on the button to toggle the automatic calculation of this parameter
+  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is too big to be corrected with this parameter, you'll have to adjust the position of the filmgate, moving it to the left (moves the frame down) or to the right (moves it up). Click on the button to toggle the automatic calculation of this parameter
   * **PT Level**: Since the previous parameter (steps/frame) may not not be enough to precisely position the frame, this second parameter is used to achieve a more precise position. After the stepper motor has unconditionally advanced the number of steps defined by the previous parameter, the scanner will perform additional steps, checking after each step if the photo-transistor has reached the level indicated here; If it does, it will stop and take the snapshot, otherwise it will perform another step and check again. This parameter depends on multiple factors, among them the IR led and photo-transistors used in each specific scanner build, but also the film might have an influence.
 * **Speed / Quality**
-  * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). Please note that faster speeds might result in worse frame positioning. I recommend to start with 5 and test up and down from there if required.
-  * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken.
+  * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). As of version 1.8.33, frame positioning should be quite stable even at the highest speed, but still recommendation is to start with 5 and test up and down from there to select the speed best adapted to your scanner
+  * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken. Recommended value is 100 ms, but this should be quite specific to each scanner 
 * **Plotter area**: Enabled with the '-p' command line parameter. Displays the photo-transistor level as detected by Arduino, with the value of the maximum value (for the last few seconds). Useful to adjust the photo-transistor height without requiring Arduino IDE. However, it might impact performance.
 
 ### Experimental mode
 Expert mode can be enabled with command line parameter '-x'
-* **HQ On**: Captures each frame using the raw stream provided by PiCamera2 which, in theory, should provide higher resolution. This was included in the earlier versions of ALT-Scann8 but has never been tested
-* **Turbo On**: Captures each frame using the video stream provided by PiCamera2 which, in theory, should be faster. This was included in the earlier versions of ALT-Scann8 but has never been tested
 * **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
 * **RW/FF speed**: Sets the speed of rewind/fast forward operation
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
 * **Movie backwards**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
+* **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it.
