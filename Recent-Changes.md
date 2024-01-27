@@ -1,3 +1,6 @@
+* 27th Jan 2024: ALT-Scann8 1.8.35 - Merge in place
+  * Committed by mistake, untested
+  * Attempt at performing the Mertens merge at the Raspberry Pi, right after capture, ir order to make better use of the delays while the HQ camera adapts the exposure for the different captures. The two theoretical advantages are that the merge time os overlapped with the capture (so that it does not need to be done at post-processing) and that only one file per frame is saved (less disk space required). However, still to be seen if this is operational with the RPi4 (even the RPi5), since Mertens merge is heavy.
 * 26th Jan 2024: ALT-Scann8 1.8.33 - This version bring a couple of important fixes on Arduino side that should allow the scanner to operate at higher speeds without stability problems
   * Add 'video time' in current frame box
   * Prevent drawing in the top 15 pixels of plotter area
