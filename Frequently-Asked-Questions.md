@@ -60,7 +60,7 @@ Table of Contents:
 
 **Q:** Before I start scanning a movie, which points should I check to make sure everything is ready?
 
-**A:** Yes, there are a few things to double check, **which are important if you do not want to realize your scan useless when it is too late** (specially if you are performing an HDR scan that can take more than 8 hours to complete):
+**A:** Yes, there are a few things to double check, **which are important if you do not want to realize your scan is useless when it is too late** (specially if you are performing an HDR scan that can take more than 8 hours to complete):
   * Image size: To start with, make sure the image in your film fills as much as possible the camera sensor, not forgetting to keep the holes well visible (at least 50% of the hole should appear in the capture). Specially important when switching between 8mm and Super 8, since image size is quite different.
   * Horizontal position: Once the image size is what you want, make sure the image is well positioned horizontally by using the front know in the film plate. Thr right part of the image should stay visible, same as the sprocket holes. This step and the previous are normally performed in combination
   * Focus: Make sure the image is well focused. Using the 'Real time display' and 'Focus Zoom' buttons carefully look at the image and move the camera (or turn the focus knob, if you build the [focus helper](https://www.thingiverse.com/thing:5603947) I added in Thingiverse) until the image is well focused, and the grain is visible in the zoomed image.
