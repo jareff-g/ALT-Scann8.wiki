@@ -6,6 +6,7 @@ Table of Contents:
 * [Question 5](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-5): Which other components (python or otherwise) are required to run ALT-Scann8?
 * [Question 6](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-6): Is it a good idea alter the position of the camera while scanning?
 * [Question 7](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-7): Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
+* [Question 8](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-8): Before I start scanning a movie, which points should I check to make sure everything is ready?
 ***
 #### <a name="question-1"></a> Question 1
 
@@ -54,4 +55,17 @@ Table of Contents:
 **Q:** Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
 
 **A:** Increase the 'Fine tune' value. This used to be a problems with ALT-Scann8 versions prior to 1.8.33, due to the PT level to trigger a frame being too low with the fine tune at minimum. After 1.8.33 a minimum level is enforced to guarantee detection in any case.
+***
+#### <a name="question-6"></a> Question 8
+
+**Q:** Before I start scanning a movie, which points should I check to make sure everything is ready?
+
+**A:** Yes, there are a few things to double check, which are important if you do not want to realize at the end of the scan it is not OK, specially if you are performing an HDR scan that can take more than 8 hours to complete:
+  * Image size: To start with, make sure the image in your film fills as much as possible the camera sensor, not forgetting to keep the holes well visible (at least 50% of the hole should appear in the capture). Specially important when switching between 8mm and Super 8, since image size is quite different.
+  * Horizontal position: Once the image size is what you want, make sure the image is well positioned horizontally by using the front know in the film plate. Thr right part of the image should stay visible, same as the sprocket holes. This step and the previous are normally performed in combination
+  * Focus: Make sure the image is well focused. Using the 'Real time display' and 'Focus Zoom' buttons carefully look at the image and move the camera (or turn the focus knob, if you build the [focus helper](https://www.thingiverse.com/thing:5603947) I added in Thingiverse) until the image is well focused, and the grain is visible in the zoomed image.
+  * Film type: Check you have selected the correct type (ALT-Scann 8 will not try to detect the correct type for you).  If you have doubts abotu what film type you are dealign with, a visit to [wikipedia](https://en.wikipedia.org/wiki/Super_8_film) may help
+  * Speed: It is recommend to start with a low speed (1), unless you know your scanner behaves well with higer speeds
+  * Frames to go: Especially if you are scanning a long film, or performing an HDR scan it is interesting to enter the approximate number of frames in the reel you are about to scan, so that you have an estimated time to completion
+  * And in general, check all the other options to make sure they match what you want to do, but the ones described before are the ones that, by experience, it is easy to forget, an drealize onyl once it is too late :-(
 ***
