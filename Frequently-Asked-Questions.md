@@ -13,7 +13,7 @@ Table of Contents:
 **Q:** While scanning, the frames are usually misaligned so that a full frame is not captured inside the image. What could be the reason?
 
 **A:** There are several possible causes for this, listed below:
-  * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which migth increase the tension a bit) but still the best solution is to install a capstan.
+  * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which might increase the tension a bit) but still the best solution is to install a capstan.
   * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
   * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) after one big reel has been scanned, to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan). Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
 ***
@@ -48,7 +48,7 @@ Table of Contents:
 
 **Q:** Is it a good idea alter the position of the camera while scanning?
 
-**A:** No, it isn't. While scanning a film, it is very important not to alter teh position of the camera in any way, otherwise it will cause problems later on in AfterScan to stabilize and crop the film.  
+**A:** No, it isn't. While scanning a film, it is very important not to alter the position of the camera in any way, otherwise it will cause problems later on in AfterScan to stabilize and crop the film.  
 ***
 #### <a name="question-7"></a> Question 7
 
@@ -62,10 +62,11 @@ Table of Contents:
 
 **A:** Yes, there are a few things to double check, **which are important if you do not want to realize your scan is useless when it is too late** (specially if you are performing an HDR scan that can take more than 8 hours to complete):
   * Image size: To start with, make sure the image in your film fills as much as possible the camera sensor, not forgetting to keep the holes well visible (at least 50% of the hole should appear in the capture). Specially important when switching between 8mm and Super 8, since image size is quite different.
-  * Horizontal position: Once the image size is what you want, make sure the image is well positioned horizontally by using the front know in the film plate. Thr right part of the image should stay visible, same as the sprocket holes. This step and the previous are normally performed in combination
+  * Horizontal position: Once the image size is what you want, make sure the image is well positioned horizontally by using the front know in the film plate. The right part of the image should stay visible, same as the sprocket holes. This step and the previous are normally performed in combination
   * Focus: Make sure the image is well focused. Using the 'Real time display' and 'Focus Zoom' buttons carefully look at the image and move the camera (or turn the focus knob, if you build the [focus helper](https://www.thingiverse.com/thing:5603947) I added in Thingiverse) until the image is well focused, and the grain is visible in the zoomed image.
-  * Film type: Check you have selected the correct type (ALT-Scann 8 will not try to detect the correct type for you).  If you have doubts abotu what film type you are dealign with, a visit to [wikipedia](https://en.wikipedia.org/wiki/Super_8_film) may help
-  * Speed: It is recommend to start with a low speed (1), unless you know your scanner behaves well with higer speeds
+  * Film type: Check you have selected the correct type (ALT-Scann 8 will not try to detect the correct type for you).  If you have doubts about what film type you are dealing with, a visit to [wikipedia](https://en.wikipedia.org/wiki/Super_8_film) may help
+  * Stabilization delay: Use a safe value for this one (around 100 ms). Shaky frames resulting when taking the snapshot too fast after advancing the film are not evident in ALT-Scann8 preview, but you'll notice right away when you load them in AfterScan
+  * Speed: It is recommend to start with a low speed (1), unless you know your scanner behaves well with higher speeds
   * Frames to go: Especially if you are scanning a long film, or performing an HDR scan it is interesting to enter the approximate number of frames in the reel you are about to scan, so that you have an estimated time to completion (you can find a table with the estimated number of frames based on reel diameter [here](https://github.com/jareff-g/ALT-Scann8/wiki/Recent-Changes#reel-frames))
-  * And in general, check all the other options to make sure they match what you want to do, but the ones described before are the ones that, by experience, it is easy to forget, an drealize onyl once it is too late :-(
+  * And in general, check all the other options to make sure they match what you want to do, but the ones described before are the ones that, by experience, it is easy to forget, and realize only once it is too late :-(
 ***
