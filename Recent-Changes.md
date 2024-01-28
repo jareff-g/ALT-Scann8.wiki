@@ -1,3 +1,5 @@
+* 28th Jan 2023: ALT-Scann8 1.8.40 - Merge in place (working)
+  * Mertens merge done while scanning, by the Raspberry Pi, is working now but, as anticipated, it comes at a cost: 12 frames per minute vs 35 FPM with the 'standard' HDR capture (3 frames to be merged at post-production by AfteScan).
 * 27th Jan 2024: ALT-Scann8 1.8.35 - Merge in place
   * Committed by mistake, untested
   * Attempt at performing the Mertens merge at the Raspberry Pi, right after capture, ir order to make better use of the delays while the HQ camera adapts the exposure for the different captures. The two theoretical advantages are that the merge time os overlapped with the capture (so that it does not need to be done at post-processing) and that only one file per frame is saved (less disk space required). However, still to be seen if this is operational with the RPi4 (even the RPi5), since Mertens merge is heavy.
