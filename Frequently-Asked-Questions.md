@@ -54,7 +54,7 @@ Table of Contents:
 
 **Q:** Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
 
-**A:** Increase the 'Fine tune' value. This used to be a problems with ALT-Scann8 versions prior to 1.8.33, due to the PT level to trigger a frame being too low with the fine tune at minimum. After 1.8.33 a minimum level is enforced to guarantee detection in any case. To complement this information, below you can see how the automatic PT level feature works, adapting the threshold dynamically to the varying levels reported by the photo-transistor:
+**A:** Increase the 'Fine tune' value. This used to be a problems with ALT-Scann8 versions prior to 1.8.33, due to the PT level to trigger a frame being too low with the fine tune at minimum. After 1.8.33 a minimum level is enforced to guarantee detection in any case. To complement this information, below you can see how the automatic PT level feature works, adapting the threshold (in red) dynamically to the varying levels reported by the photo-transistor (in blue):
 
 <p align="left">
 <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/19fe43dd-f434-4740-8c59-a43e2433d4a7" width="200" />
