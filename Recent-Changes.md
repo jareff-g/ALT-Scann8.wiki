@@ -5,7 +5,7 @@
   * Extra steps can now be set to negative values (-30 to +30). When negative, they are subtracted from the minimum number of steps where Arduino will start considering the photo-transistor, if positive is still the same, unconditional number os steps are done after frame is detected, before snapshot is taken. Normally, if extra steps needs to be used, it means there is something wrong elsewhere.
   * Display popup warning when running out of disk space
   * Move Multi-exposure frame to experimental area (as final results are not as good as expected, mainly due to lack ho homogenity in the brightness of the video (lot of flickering)
-  * Include raw mode 1332x990 (120.05 fps) in experimental mode (-x) only. This allows faster scanning (350FPM with no stabilization delay), but requires to physically open the zoom in the lens since it appear sto use only the center of the sensor. Not very useful, just 'experimental'
+  * Include raw mode 1332x990 (120.05 fps) in experimental mode (-x) only. This allows faster scanning (350FPM with no stabilization delay), but requires to physically open the zoom in the lens since HQ camera appears to use only the center of the sensor. Not very useful, just 'experimental'
   * Fixed bug where scan process would become progressively slower
 * 28th Jan 2023: ALT-Scann8 1.8.40 - Merge in place (working)
   * Mertens merge done while scanning, by the Raspberry Pi, is working now but, as anticipated, it comes at a cost: 12 frames per minute vs 35 FPM with the 'standard' HDR capture (3 frames to be merged at post-production by AfteScan).
