@@ -1,5 +1,5 @@
 Table of Contents:
-* [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues, what are the causes?
+* [Question 1](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): How do I set up my Raspberry Pi to run ALT-Scann 8?
 * [Question 2](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-2): Auto Exposure / White balance: What is the meaning of Catch-up delay/Match margin?
 * [Question 3](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-3): What is the stabilization delay?
 * [Question 4](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-4): Should I use automatic white balance?
@@ -7,15 +7,26 @@ Table of Contents:
 * [Question 6](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-6): Is it a good idea alter the position of the camera while scanning?
 * [Question 7](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-7): Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
 * [Question 8](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-8): Before I start scanning a movie, which points should I check to make sure everything is ready?
+* [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues, what are the causes?
 ***
 #### <a name="question-1"></a> Question 1
+**Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
 
-**Q:** While scanning, the frames are usually misaligned so that a full frame is not captured inside the image. What could be the reason?
-
-**A:** There are several possible causes for this, listed below:
-  * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which might increase the tension a bit) but still the best solution is to install a capstan.
-  * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
-  * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) after one big reel has been scanned, to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan). Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
+**A:** The following points describe how to proceed in order to be able to run ALT-Scann 8 in your Raspberry Pi (normall part of an already built T-Scann 8)
+  * Your T-Scann 8 scanner needs to have been built with a compatible Raspberry Pi, and a Raspberry Pi HQ camera. ALT-Scann 8 has been only tested with Raspberry Pi 4 2GB and the HQ camera. Other cameras might work if they are supported by PiCamera2, but not guaranteed.
+  * The Operating system on the Raspberry Pi needs to be Bullseye. Bookworm (newer) has not yet been tested, and versions older than Bullseye are (AFAIK) not compatible with PiCamera2, which is mandatory for ALT-Scann8. Even if you can use either 32 or 64 bit Bullseye, performance is much better with 64 bit, which is strongly reccommended (ALT-Scan 8 is not tested on the 32 bit version)
+  * Once your OS is installed, you need to change a couple of things using 'raspi-config' (Interface options):
+    * Enable I2C interface
+    * Disable legacy camera support
+    * Enable VNC (optional, if you want to handle the Raspberry Pi desktop from your main desktop)
+    * Enable SSH (optional, same as previous but command line only, more tricky to configure)
+  * On the Raspberry Pi, you have to install some additional software. Open a shell and run the following commands:
+    * sudo apt-get install python3-tk
+    * sudo apt-get install python3-pil.imagetk
+    * sudo apt install python3-numpy
+    * sudo apt install python3-opencv
+    * sudo apt install python3-psutil
+  * And that should be enough. In case of problems, open an [issue] and I'll try to help
 ***
 #### <a name="question-2"></a> Question 2
 **Q:** What is the meaning of 'Catch-up delay' and 'Match margin' in the Auto Exposure / White balance area?
@@ -74,4 +85,12 @@ Table of Contents:
   * Speed: It is recommend to start with a low speed (1), unless you know your scanner behaves well with higher speeds
   * Frames to go: Especially if you are scanning a long film, or performing an HDR scan it is interesting to enter the approximate number of frames in the reel you are about to scan, so that you have an estimated time to completion (you can find a table with the estimated number of frames based on reel diameter [here](https://github.com/jareff-g/ALT-Scann8/wiki/Recent-Changes#reel-frames))
   * And in general, check all the other options to make sure they match what you want to do, but the ones described before are the ones that, by experience, it is easy to forget, and realize only once it is too late :-(
+***
+#### <a name="question-9"></a> Question 9
+**Q:** While scanning, the frames are usually misaligned so that a full frame is not captured inside the image. What could be the reason?
+
+**A:** There are several possible causes for this, listed below:
+  * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which might increase the tension a bit) but still the best solution is to install a capstan.
+  * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
+  * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) after one big reel has been scanned, to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan). Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
 ***
