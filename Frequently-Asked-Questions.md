@@ -7,7 +7,7 @@ Table of Contents:
 * [Question 6](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-6): Is it a good idea alter the position of the camera while scanning?
 * [Question 7](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-7): Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
 * [Question 8](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-8): Before I start scanning a movie, which points should I check to make sure everything is ready?
-* [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-1): Frame alignment issues, what are the causes?
+* [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9): Frame alignment issues, what are the causes?
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -72,7 +72,7 @@ Table of Contents:
 </p>
 
 ***
-#### <a name="question-6"></a> Question 8
+#### <a name="question-8"></a> Question 8
 
 **Q:** Before I start scanning a movie, which points should I check to make sure everything is ready?
 
