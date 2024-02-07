@@ -97,5 +97,6 @@ Table of Contents:
 ***
 #### <a name="question-10"></a> Question 10
 **Q:** The film is not advancing one frame at a time. Instead, it appears to move a fraction of a frame, either upwards or downwards. What could be the reason?
+
 **A:** Most likely the film type configured in ALT-Scann8 is incorrect. If the apparent frame movement is upwards most likely you need to configure 'R8'. If they appear to go down, 'S8'. As a reminder, Super 8 (S8) film as oen sprocked hole in the middle of the frame, while for Regular 8 (R8) the sprocket holes are positioned between frames. If still not clear you cah check [this picture](https://en.wikipedia.org/wiki/Super_8_film#/media/File:8mm_and_super8.png) from Wikipedia.
 ***
