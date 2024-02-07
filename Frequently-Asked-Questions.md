@@ -8,6 +8,7 @@ Table of Contents:
 * [Question 7](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-7): Automatic PT level is not working fine. Despite the photo-transistor levels visible in the embedded plotter being apparently correct, the levels updated in the spinbox appear too low, and frames are not detected at the correct position. What could be the cause?
 * [Question 8](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-8): Before I start scanning a movie, which points should I check to make sure everything is ready?
 * [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9): Frame alignment issues, what are the causes?
+* [Question 10](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-10): The film is not advancing one frame at a time. Instead, it appears to move a fraction of a frame, either upwards or downwards. What could be the reason?
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -93,4 +94,8 @@ Table of Contents:
   * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which might increase the tension a bit) but still the best solution is to install a capstan.
   * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
   * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) after one big reel has been scanned, to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan). Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
+***
+#### <a name="question-10"></a> Question 10
+**Q:** The film is not advancing one frame at a time. Instead, it appears to move a fraction of a frame, either upwards or downwards. What could be the reason?
+**A:** Most likely the film type configured in ALT-Scann8 is incorrect. If the apparent frame movement is upwards most likely you need to configure 'R8'. If they appear to go down, 'S8'. As a reminder, Super 8 (S8) film as oen sprocked hole in the middle of the frame, while for Regular 8 (R8) the sprocket holes are positioned between frames. If still not clear you cah check [this picture](https://en.wikipedia.org/wiki/Super_8_film#/media/File:8mm_and_super8.png) from Wikipedia.
 ***
