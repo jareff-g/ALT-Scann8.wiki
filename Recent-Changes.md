@@ -1,3 +1,19 @@
+* 10th Feb 2023: ALTScann8 1.9.5 - Changes since last update
+  * Improved frame detection for cases where film is clear or even transparent around sprocket holes
+  * Display minimum value in integrated plotter
+  * Auto PT level mode: Calculate threshold only when minimum steps per frame are reached (cleaner plotter graph)
+  * Prevent unrecognized Arduino command 86 when not using expert mode
+  * Rename 'Focus control' frame to 'Zoom control'
+  * Convert S8/R8 buttons to Radio Buttons
+  * Scanner Auto-stop
+    * Disabled by default: Added checkbox to enable/disable it
+    * Two auto-stop trigger modes (film detection, frames-to-go counter reaches zero)
+    * New algorithm for film detection. Should work better now
+  * Display warning popup if files might be overwritten in target folder
+  * Few bug fixes in Arduino code to prevent potential issues (parameter validation for 3 commands lacking it)
+  * Regression fixed: ALT-Scann8 was crashing when 'Negative'Film' button was selected 
+  * Few UI bug fixes
+  * Logs added to try to identify origin of random bug (plotter stops plotting data) 
 * 5th Feb 2024: ALT-Scann8 1.9.0
   * Replace 'HQ' button with drop down with different resolutions (although minimum captor in HQ camera is always "2028x1520" at the minimum, so no speed gain
   * Replace file type (jpg/png) radio buttons with drop down
