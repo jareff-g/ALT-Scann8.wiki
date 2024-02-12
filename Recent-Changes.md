@@ -1,3 +1,10 @@
+* 12th Feb 2024: ALT-Scann 1..12
+  * UI harmonization (spinbox handling, buttons appereance, value validation) 
+  * Display exposure in ms instead of arbitrary conversion
+  * Add button to toggle UI between full and minimal modes
+  * Allow preview window to be manually closed without application crashing
+  * Expert mode, experimental mode and plotter are enabled by default now
+  * Several bugfixes (details in commits)
 * 10th Feb 2023: ALTScann8 1.9.5 - Changes since last update
   * Improved frame detection for cases where film is clear or even transparent around sprocket holes
   * Display minimum value in integrated plotter
