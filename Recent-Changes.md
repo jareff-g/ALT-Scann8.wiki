@@ -1,3 +1,8 @@
+* 13th Feb 2024 - ALT-Scann8 1.9.20. **Warning**: This version has quite a lot of changes (not only in the affected areas), so bugs are expected. It you want to stay safe, I have created a [stable branch](https://github.com/jareff-g/ALT-Scann8/tree/stable) (1.9.12 for now) that you can use. That branch will be updated less frequently.
+  * Improved field validation. Now values entered via keyboard are validated, and highlighted in red if not inside the correct range. they will become back once the value is correct. When scanning is active, value input via keyboard is disabled, to avoid disrupting the scan process (but some values can still be modified using arrow keys as before).
+  * Bugfixes
+    * Sharpness value was handled by the UI but never set at camera level, except at init time (so always 1)
+    * Set exposure at camera after configuration read
 * 12th Feb 2024: ALT-Scann 1..12
   * UI harmonization (spinbox handling, buttons appereance, value validation) 
   * Display exposure in ms instead of arbitrary conversion
