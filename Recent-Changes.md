@@ -1,3 +1,6 @@
+* 14th Feb 2024 - ALT-Scann8 1.9.22
+  * Added support to capture raw images to DNG files
+  * Fixed bug in Arduino resulting in broken automatic steps/frame
 * 13th Feb 2024 - ALT-Scann8 1.9.21
   * As already anticipated, there was a bug in 1.9.20 (maybe more?). When scanner started, everything freezed. This version corrects the issue.
 * 13th Feb 2024 - ALT-Scann8 1.9.20. **Warning**: This version has quite a lot of changes (not only in the affected areas), so bugs are expected. It you want to stay safe, I have created a [stable branch](https://github.com/jareff-g/ALT-Scann8/tree/stable) (1.9.12 for now) that you can use. That branch will be updated less frequently.
@@ -6,7 +9,7 @@
     * Sharpness value was handled by the UI but never set at camera level, except at init time (so always 1)
     * Set exposure at camera after configuration read
 * 12th Feb 2024: ALT-Scann 1..12
-  * UI harmonization (spinbox handling, buttons appereance, value validation) 
+  * UI harmonization (spinbox handling, buttons appearance, value validation) 
   * Display exposure in ms instead of arbitrary conversion
   * Add button to toggle UI between full and minimal modes
   * Allow preview window to be manually closed without application crashing
