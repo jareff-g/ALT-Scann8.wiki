@@ -1,5 +1,6 @@
 * 14th Feb 2024 - ALT-Scann8 1.9.22
   * Added support to capture raw images to DNG files
+    * Note: DNG files are not supported by AfterScan (and probably will never be). This is provided for people doing post-processing elsewhere
   * Fixed bug in Arduino resulting in broken automatic steps/frame
 * 13th Feb 2024 - ALT-Scann8 1.9.21
   * As already anticipated, there was a bug in 1.9.20 (maybe more?). When scanner started, everything freezed. This version corrects the issue.
