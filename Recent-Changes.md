@@ -1,3 +1,11 @@
+* 15th Feb 2024 - ALT-Scann8 1.9.23
+  * Fix problem and inconsistencies in folder creation/selection buttons.
+  * Prevent spinboxes from being modified with arrow keys when they are in automatic mode (can still be modified using widget controls)
+  * Frames to go: Add a 5 sec delay before count down starts (allow user time to type in the number)
+  * Replace toggle buttons for spinboxes with automatic mode by real checkboxes.
+  * Unique auto checkboxes for both white balance channels
+  * Background color of spinboxes set to 'pale green' when in automatic mode
+  * Align labels of spinboxes 
 * 14th Feb 2024 - ALT-Scann8 1.9.22
   * Added support to capture raw images to DNG files
     * Note: DNG files are not supported by AfterScan (and probably will never be). This is provided for people doing post-processing elsewhere
