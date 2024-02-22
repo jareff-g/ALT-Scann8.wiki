@@ -1,3 +1,40 @@
+* 22nd Feb 2024 - ALT-Scann8 1.9.37 (in develop branch only)
+  * New version committed to develop branch, in anyone can test it before I merge with Master. Main changes:
+    * Mapped 9 new camera controls from LibCamera
+    * AeConstraintMode: Sets the constraint mode of the AEC/AGC algorithm
+      * Normal - normal metering
+      * Highlight - meter for highlights
+      * Shadows - meter for shadows
+    * AeMeteringMode: Sets the metering mode of the AEC/AGC algorithm
+      * CentreWeighted - centre weighted metering
+      * Spot - spot metering
+      * Matrix - matrix metering
+    * AeExposureMode: Sets the exposure mode of the AEC/AGC algorithm
+      * Normal - normal exposures
+      * Short - use shorter exposures
+      * Long - use longer exposures
+    * Brightness: Adjusts the image brightness where -1.0 is very dark, 1.0 is very bright, and 0.0 is the default "normal" brightness. 
+    * Contrast: Sets the contrast of the image, where zero means "no contrast", 1.0 is the default "normal" contrast, and larger values increase the contrast proportionately.
+    * Saturation: Amount of colour saturation, where zero produces greyscale images, 1.0 represents default "normal" saturation, and higher values produce more saturated colours. 
+    * AnalogueGain: Analogue gain applied by the sensor.
+    * ExposureValue: Exposure compensation value in "stops", which adjusts the target of the AEC/AGC algorithm. Positive values increase the target brightness, and negative values decrease it. Zero represents the base or "normal" exposure level.
+    * AwbMode: Sets the mode of the AWB algorithm
+      * Auto - any illumant
+      * Tungsten - tungsten lighting
+      * Fluorescent - fluorescent lighting
+      * Indoor - indoor illumination
+      * Daylight - daylight illumination
+      * Cloudy - cloudy illumination
+  * Fix errors when exiting  application
+  * Capture resolutions taken from camera (those flagged with * are cropped, require adjusting lens)
+    * Two non-native resolutions (1024x769, 640x480) added for convenience (smaller file size) - Use cropped resolution, require lens adjustment
+  * Some code converted to classes in external files. **It is important to copy all python files together with ALT-Scann8.py**
+  * Exposure range limited from 0 to 1 second
+  * Persist main window position
+  * Correct auto exposure/WB update in UI
+  * Adapt ranges accepted by camera-related widgets to values accepted by PiCamera2 
+  * Added frame with average times used by differetn scannign tasks (preview, save, exp/wb adaptation)
+  * Cleanup of UI and several bugfixes a bit everywhere
 * 15th Feb 2024 - ALT-Scann8 1.9.23
   * Fix problem and inconsistencies in folder creation/selection buttons.
   * Prevent spinboxes from being modified with arrow keys when they are in automatic mode (can still be modified using widget controls)
