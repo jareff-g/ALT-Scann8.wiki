@@ -35,7 +35,33 @@
   * **Exposure**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
   * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
   * **Match margin**: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
-  * **Catch-up delay**: Can be selected when the corresponding value is in automatic mode (green background button). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
+  * **Match wait**: Can be selected when the corresponding value is in automatic mode (green background button). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
+  * **AE Const. Mode (AeConstraintMode)**: Sets the constraint mode of the AEC/AGC algorithm
+    * Normal - normal metering
+    * Highlight - meter for highlights
+    * Shadows - meter for shadows
+  * **AE Meter Mode (AeMeteringMode)**: Sets the metering mode of the AEC/AGC algorithm
+    * CentreWeighted - centre weighted metering
+    * Spot - spot metering
+    * Matrix - matrix metering
+  * **AE ExposureMode (AeExposureMode)**: Sets the exposure mode of the AEC/AGC algorithm
+    * Normal - normal exposures
+    * Short - use shorter exposures
+    * Long - use longer exposures
+  * **AWB Mode (AwbMode)**: Sets the mode of the AWB algorithm
+    * Auto - any illumant
+    * Tungsten - tungsten lighting
+    * Fluorescent - fluorescent lighting
+    * Indoor - indoor illumination
+    * Daylight - daylight illumination
+    * Cloudy - cloudy illumination
+* **Brightness/Contrast area**
+  * **Brightness**: Adjusts the image brightness where -1.0 is very dark, 1.0 is very bright, and 0.0 is the default "normal" brightness.
+  * **Contrast**: Sets the contrast of the image, where zero means "no contrast", 1.0 is the default "normal" contrast, and larger values increase the contrast proportionately.
+  * **Saturation**: Amount of color saturation, where zero produces greyscale images, 1.0 represents default "normal" saturation, and higher values produce more saturated colors.
+  * **Analog. gain (AnalogueGain)**: Analogue gain applied by the sensor.
+  * **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
+  * **Exp. Comp. (ExposureValue)**: Exposure compensation value in "stops", which adjusts the target of the AEC/AGC algorithm. Positive values increase the target brightness, and negative values decrease it. Zero represents the base or "normal" exposure level.
 * **Frame align area**: These parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Since October 2023, both can be automatically calculated by ALT-Scann8, so no need to adjust them manually in most cases. If you face a specific case where automatic settings do not work, manual mode can be toggled by double clicking on the text box for each value. Anyhow below you can find a brief description of each field.
   * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). Click on the button to toggle the automatic calculation of this parameter
   * **PT Level**: Since the previous parameter (steps/frame) may not not be enough to precisely position the frame, this second parameter is used to achieve a more precise position. After the stepper motor has unconditionally advanced the number of steps defined by the previous parameter, the scanner will perform additional steps, checking after each step if the photo-transistor has reached the level indicated here; If it does, it will stop and take the snapshot, otherwise it will perform another step and check again. This parameter depends on multiple factors, among them the IR led and photo-transistors used in each specific scanner build, but also the film might have an influence.
@@ -56,7 +82,6 @@ Experimental mode can be enabled with command line parameter '-x'
   * **Bracket width**: Sets the width of the multi-exposure bracket
   * **Auto bracket**: Alt-Scann8 will recalculate every 8 frames the bracket settings according to the automatic exposure reported by the camera, so that this exposure is in the middle of the bracket
   * ⚠️ **Warning: This feature is experimental.**  Mertens algorithm used for merging the different exposures is applied to each set independently, which often results in slight different overall brightness, causing an ugly flickering in the final video. Together with the heavy processing required by this capture mode, both at scan time and during post-processing, is a good reason not to use this mode (alternatively, you can try to use the soon-to-be-added gamma correction feature in AfterScan)
-* **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
 * **RW/FF speed**: Sets the speed of rewind/fast forward operation
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
 * **Movie backwards**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
