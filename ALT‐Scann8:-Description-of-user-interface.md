@@ -1,6 +1,6 @@
 ### Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/1436830b-39c1-4a05-ac25-25a5aaaf65d9" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cda0a419-44b0-4f14-9b8c-6ebaad4ae3d9" width="800" />
 </p>
 
 * **Exit**: Terminates application (current settings are saved on exit, so that they can be reloaded upon next start, to allow resuming work at the same point
