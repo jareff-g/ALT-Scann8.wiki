@@ -27,10 +27,19 @@
 * **Movie Forward**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped. Real time display might be activated while the movie advances
 * **'<<'** (Rewind): Rewinds the film, with the film routed via the upper path of T-Scann 8. ALT-Scann 8 will try to detect if film is still routed via the film gate, and block the operation in case it does. However, the detection mechanism is based in parameters that might vary for each scanner, so be ready to power down your scanner the first time you try this in case it doesn't work.
 * **'>>'** (Fast Forward): Same as previous point, but advancing the film. Same warning.
-* **Negative image**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, as I do not have any, not sure resulting images will look fine)
-* **Real time display ON**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
-* **Focus zoom**: While real time display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
-* **Focus control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
+* **Negative film**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, as I do not have any, not sure resulting images will look fine)
+* **Focus view**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
+* **Zoom view**: While real time display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
+* **Zoom control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
+* **Auto Stop if**: If selected, allows to automatically stop the scan process when one of two conditions are met:
+  * No film: When film is no longer detected at film gate
+  * Count zero: When the frames-to-go counter reaches zero
+* **Toggle UI**: Toggles the UI between full mode (all controls displayed) and reduced mode (only essential controls are displayed)
+* **Avg time**: Displays the average time (last 50 frames) spent in some scanning tasks:
+  * Save: Time spent saving frame
+  * Prvw: Time spent displaying preview image
+  * AWB: Time spent waiting for white balance to converge to automatic value 
+  * AE: Time spent waiting for exposure to converge to automatic value 
 * **Auto Exposure / White balance area**
   * **Exposure**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
   * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
