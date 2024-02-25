@@ -1,6 +1,6 @@
 * 24th Feb 2024 - ALT-Scann8 1.10.0
-  * Merged in Master all the changes from Develop 1.9.37 (listed below) plus a couple addional changes:
-    * Undo two recent changes, done with the idea of optimizing captures, but that finally has the opposite effect:
+  * Merged in Master all the changes from Develop 1.9.37 (listed below) plus a couple additional changes:
+    * Undo two recent changes, done with the idea of optimizing captures, but that finally had the opposite effect:
       * Except for DNG and PNG captures, which require (DNG) or benefit from (PNG) capturing using a request, capture the image from PiCamera2 and save it using PIL library
       * Use the preview display thread to display preview images instead of displaying them in the capture loop, as it is more efficient
 * 22nd Feb 2024 - ALT-Scann8 1.9.37 (in develop branch only)
