@@ -10,7 +10,10 @@
   * **Existing**: Selects an existing folder. After selecting the folder, you will be asked for the frame number where the scan process should start (in case the folder already contains frames scanned previously)
 * **Capture resolution & file type**
     * **Resolution**: Resolution to use to capture film frames. Note that resolution below 2028x1520 will anyhow use raw sensor resolution of  2028x1520, so the only advantage of using them would be the smaller file size.
-    * **Type**: Format to use for when saving the file, JPG or PNG. PNG has more quality (lossless) however file sizes are substantially bigger, and therefore scan process will be slower.
+    * **Type**: Format to use for when saving the file, 3 options are available:
+      * **JPG**: standard JPG capture, lossy compression, but using 95% quality in PIL save method
+      * **PNG**: Lossless compression, better quality than JPG, however file sizes are substantially bigger, and therefore scan process will be slower. In this case image is saved directly from the PiCamera2 library, as it is substantially faster than PIL library (however this has the drawback that negative capture when using PNG is not possible).
+      * **DNG**: Lossless raw image format. Also saved directly from PiCamera2 library, same constrain as PNG (no negative capture possible). ** This format cannot be handled by AfterScan**, you'll need to convert it to JPG or PNG elsewhere.
 * **Scanned frames**: Displays the sequential number of the frame being scanned. It also displays:
   * The number of frames scanned per minute, calculation based in the last 60 seconds
   * The timestamp of the current frame since the start of the scan (basically converting the number of scanned frames to time, accounting for the film type)
@@ -36,10 +39,10 @@
   * Count zero: When the frames-to-go counter reaches zero
 * **Toggle UI**: Toggles the UI between full mode (all controls displayed) and reduced mode (only essential controls are displayed)
 * **Avg time**: Displays the average time (last 50 frames) spent in some scanning tasks:
-  * Save: Time spent saving frame
-  * Prvw: Time spent displaying preview image
-  * AWB: Time spent waiting for white balance to converge to automatic value 
-  * AE: Time spent waiting for exposure to converge to automatic value 
+  * **Save**: Time spent saving frame
+  * **Prvw**: Time spent displaying preview image
+  * **AWB**: Time spent waiting for white balance to converge to automatic value 
+  * **AE**: Time spent waiting for exposure to converge to automatic value 
 * **Auto Exposure / White balance area**
   * **Exposure**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
   * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
