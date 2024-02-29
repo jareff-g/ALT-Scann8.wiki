@@ -103,5 +103,6 @@ Table of Contents:
 ***
 #### <a name="question-11"></a> Question 11
 **Q:** While scanning a film, I can see scanning speed variations as it progress. What is the reason for this to happen?
+
 **A:** If you are using automatic exposure, or automatic white balance, and you select the 'Match wait' option, ALT-Scann8 will wait for the exposure (or white balance) to stabilize before capturing the frame. If your film has many contrasting scenes where the exposure or white balance might change, it will affect the scanning speed. If you want to avoid that, you can either uncheck 'Match wait', or increase the 'Match margin' value. However, doing that might cause the exposure/white balance adaptation visible in the resulting video.
 ***
