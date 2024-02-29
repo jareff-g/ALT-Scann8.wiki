@@ -9,6 +9,7 @@ Table of Contents:
 * [Question 8](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-8): **Before I start** scanning a movie, which points should I check to make sure everything is ready?
 * [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9): **Frame detection issues**, what are the possible causes?
 * [Question 10](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-10): The film is not advancing one frame at a time. Instead, it appears to **move a fraction of a frame**, either upwards or downwards. What could be the reason?
+* [Question 11](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-11): While scanning a film, I can see scanning speed variations as it progress. What is the reason for this to happen?
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -99,4 +100,8 @@ Table of Contents:
 **Q:** The film is not advancing one frame at a time. Instead, it appears to move a fraction of a frame, either upwards or downwards. What could be the reason?
 
 **A:** Most likely the film type configured in ALT-Scann8 is incorrect. If the apparent frame movement is upwards most likely you need to configure 'R8'. If they appear to go down, 'S8'. As a reminder, Super 8 (S8) film as one sprocket hole in the middle of the frame, while for Regular 8 (R8) the sprocket holes are positioned between frames. If still not clear you can check [this picture](https://en.wikipedia.org/wiki/Super_8_film#/media/File:8mm_and_super8.png) from Wikipedia.
+***
+#### <a name="question-11"></a> Question 11
+**Q:** While scanning a film, I can see scanning speed variations as it progress. What is the reason for this to happen?
+**A:** If you are using automatic exposure, or automatic white balance, and you select the 'Match wait' option, ALT-Scann8 will wait for the exposure (or white balance) to stabilize before capturing the frame. If your film has many contrasting scenes where the exposure or white balance might change, it will affect the scanning speed. If you want to avoid that, you can either uncheck 'Match wait', or increase the 'Match margin' value. However, doing that might cause the exposure/white balance adaptation visible in the resulting video.
 ***
