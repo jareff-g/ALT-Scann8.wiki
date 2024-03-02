@@ -1,3 +1,15 @@
+* 2nd Mar 2024 - ALT-Scann8 1.10.14
+  * Command line option (-b) to force scrollable main window (in case UI does not fit in smaller screens)
+  * New command line parameter (-f) to define UI font size (default 11). 
+    * Adjust UI widgets (preview canvas, plot window, hole markers) according to  font size 
+  * Make 'Enter last captured frame' popup modal, and displayed always on top (cannot be hidden by main window). Also:
+    * Default to the highest frame number in selected folder
+    * Display error message if existing frames would be overwritten
+  * Convert steps/frame and PT Level auto buttons to buttons, instead of checkboxes
+  * Adjust sprocket hole markers for better match
+  * Convert AE+AWB back to buttons (from checkboxes)
+  * Disable all functional widgets while scanning
+    * Control widgets can be left enabled as before if command line parameter -w is used
 * 24th Feb 2024 - ALT-Scann8 1.10.0
   * Merged in Master all the changes from Develop 1.9.37 (listed below) plus a couple additional changes:
     * Undo two recent changes, done with the idea of optimizing captures, but that finally had the opposite effect:
