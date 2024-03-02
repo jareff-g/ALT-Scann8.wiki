@@ -1,6 +1,6 @@
 * 2nd Mar 2024 - ALT-Scann8 1.10.14
   * Command line option (-b) to force scrollable main window (in case UI does not fit in smaller screens)
-  * New command line parameter (-f) to define UI font size (default 11). 
+  * New command line parameter (-f) to define UI font size (default 11). Alternative option when UI does not fit on screen
     * Adjust UI widgets (preview canvas, plot window, hole markers) according to  font size 
   * Make 'Enter last captured frame' popup modal, and displayed always on top (cannot be hidden by main window). Also:
     * Default to the highest frame number in selected folder
