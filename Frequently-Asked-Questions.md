@@ -10,6 +10,7 @@ Table of Contents:
 * [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9): **Frame detection issues**, what are the possible causes?
 * [Question 10](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-10): The film is not advancing one frame at a time. Instead, it appears to **move a fraction of a frame**, either upwards or downwards. What could be the reason?
 * [Question 11](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-11): While scanning a film, I can see scanning speed variations as it progress. What is the reason for this to happen?
+* [Question 12](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-12): The UI of ALT-Scann8 is too big for my screen maximum resolution. Do I have any options apart from replacing it with a screen supporting a higher resolutions? 
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -106,3 +107,9 @@ Table of Contents:
 
 **A:** If you are using automatic exposure, or automatic white balance, and you select the 'Match wait' option, ALT-Scann8 will wait for the exposure (or white balance) to stabilize before capturing the frame. If your film has many contrasting scenes where the exposure or white balance might change, it will affect the scanning speed. If you want to avoid that, you can either uncheck 'Match wait', or increase the 'Match margin' value. However, doing that might cause the exposure/white balance adaptation visible in the resulting video.
 ***
+#### <a name="question-12"></a> Question 12
+**Q:** The UI of ALT-Scann8 is too big for my screen maximum resolution. Do I have any options apart from replacing it with a screen supporting a higher resolutions? 
+
+**A:** You have two command line options that can help with that:
+* -b: Forces scrollbars to be added to ALT-Scann8 main window, allowing you to scroll to access areas of the UI that won't fit in your screen
+* -f: Sets the base font size of ALT-Scann8 UI (11 by default). By setting a smaller font size, the whole UI will adjust to it, so that you should be able to make it fit in screens with smaller resolution. However, this might cause some parts of the UI to be harder to read.
