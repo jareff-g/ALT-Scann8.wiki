@@ -1,3 +1,8 @@
+* 7th Mar 2024 - ALT-Scann8 1.10.17
+  * Autosize: On startup UI resizes itself to match screen size. **It might result in font being too small**, if screen resolution is too low. In such cases you can us command line parameters '-f <font size>' (to set a bigger font) and -b (to add scrollbars to UI to make all elements accesible)
+  * Store manual WB values separated from AWB calculated ones
+  * Control widgets enabled while scanning by default. If you prefer to have then disabled use '-w' command line parameter
+  * Refresh AE/AWB values as per 'preview module' value (can be used to speed up scanning, at the cost of fewer updates in UI)
 * 2nd Mar 2024 - ALT-Scann8 1.10.14
   * Command line option (-b) to force scrollable main window (in case UI does not fit in smaller screens)
   * New command line parameter (-f) to define UI font size (default 11). Alternative option when UI does not fit on screen
