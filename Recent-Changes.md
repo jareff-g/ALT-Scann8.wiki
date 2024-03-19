@@ -1,3 +1,19 @@
+* 19th March 2024 - ALT-Scann8 1.10.45 - Main changes commits 8-19 March (ALT-Scann 1.10.18-44)
+  * Create button 'Settings' to display settings popup 
+  * Add new option to settings: 'Color coded buttons' to highlight buttons with specific colors when active
+  * Move Fahrenheit checkbox to settings menu
+  * Move log level drop-down to settings menu
+  * Move resolution / file type drop-downs to 'settings' dialog
+  * Set 2028x1520 as default resolution
+  * Set S8 by default
+  * In miscellaneous area, add emergency exit button (exit without saving configuration)
+  * Refactor code to handle status of widgets depending on other widgets
+  * Adjust some font sizes to make them more readable (scanned frames, frames to go, target folder)
+  * Add dedicated persisted option for automatic exposure (vs exposure=0 before)
+  * When scanning, display FPS instead of FPM
+  * Merge exposure/WB 'match wait' check-boxes in a single one
+  * Only manual Exp/WB values are persisted in session data, not automatic ones
+  * Arduino 1.0.20: Rwnd/FF with film in film gate, fixed Film-in-film-gate protection, broken due to another change 
 * 7th Mar 2024 - ALT-Scann8 1.10.17
   * Autosize: On startup UI resizes itself to match screen size. **It might result in font being too small**, if screen resolution is too low. In such cases you can us command line parameters '-f <font size>' (to set a bigger font) and -b (to add scrollbars to UI to make all elements accesible)
   * Store manual WB values separated from AWB calculated ones
