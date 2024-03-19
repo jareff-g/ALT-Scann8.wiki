@@ -32,7 +32,7 @@
 * **Auto Stop if**: If selected, allows to automatically stop the scan process when one of two conditions are met:
   * No film: When film is no longer detected at film gate
   * Count zero: When the frames-to-go counter reaches zero
-* **Toggle UI**: Toggles the UI between full mode (all controls displayed) and reduced mode (only essential controls are displayed)
+* **Settings**: Opens the settings window, where other non-critical options can be selected
 * **Avg time**: Displays the average time (last 50 frames) spent in some scanning tasks:
   * **Save**: Time spent saving frame
   * **Prvw**: Time spent displaying preview image
