@@ -1,19 +1,14 @@
-### Description of UI elements in ALT-Scann8
+# Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cda0a419-44b0-4f14-9b8c-6ebaad4ae3d9" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cf8ca96e-cd35-414c-8cbc-32264d0a5536" width="800" />
 </p>
 
+## Main window
 * **Exit**: Terminates application (current settings are saved on exit, so that they can be reloaded upon next start, to allow resuming work at the same point
 * **START Scan**: Initiates the film scanning process
 * **Target Folder**: Defines the folder where scanned frames will be stored
   * **New**: Creates a new folder in user's home folder
   * **Existing**: Selects an existing folder. After selecting the folder, you will be asked for the frame number where the scan process should start (in case the folder already contains frames scanned previously)
-* **Capture resolution & file type**
-    * **Resolution**: Resolution to use to capture film frames. Note that resolution below 2028x1520 will anyhow use raw sensor resolution of  2028x1520, so the only advantage of using them would be the smaller file size.
-    * **Type**: Format to use for when saving the file, 3 options are available:
-      * **JPG**: standard JPG capture, lossy compression, but using 95% quality in PIL save method
-      * **PNG**: Lossless compression, better quality than JPG, however file sizes are substantially bigger, and therefore scan process will be slower. In this case image is saved directly from the PiCamera2 library, as it is substantially faster than PIL library (however this has the drawback that negative capture when using PNG is not possible).
-      * **DNG**: Lossless raw image format. Also saved directly from PiCamera2 library, same constrain as PNG (no negative capture possible). **This format cannot be handled by AfterScan**, you'll need to convert it to JPG or PNG elsewhere.
 * **Scanned frames**: Displays the sequential number of the frame being scanned. It also displays:
   * The number of frames scanned per minute, calculation based in the last 60 seconds
   * The timestamp of the current frame since the start of the scan (basically converting the number of scanned frames to time, accounting for the film type)
@@ -98,3 +93,25 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
 * **Movie backwards**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
 * **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it. Normally not needed since all motors are set in neutral by default (when no operation is ongoing)
+
+## Settings popup window
+<p align="left">
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/927be458-e8d8-4a33-b8df-f9fb99a51561" width="200" />
+</p>
+
+* **Expert mode**: Enables expert area of ALT-Scann8 user interface, allowing access to scanner advanced settings
+* **Experimental mode**: Enables experimental area of ALT-Scann8 user interface, allowing access to scanner settings which are still incomplete or not reliable enough
+* **Plotter window**: Activates plotter area, which displays the evolution of photo-transistor signal while scanning. Useful to adjust the height of the photo-transistor 
+* **Disable tooltips**: Tooltips ar enabled by default, which this option it is possible to disable (or re-enable) them
+* **Keep widgets enabled**: Normally (almost) all widget are disabled while scanning, to avoid making accidental changes. However, if you need to make changes on the fly, you can keep camera and scanner control widgets enabled with this option
+* **Color coded buttons**: Option enable by default. It you do not like to have non-default color sin widgets, you can disable it using this option
+* **Fahrenheit**: Displays Raspberry Pi temperature in Fahrenheit degrees
+* **Display scrollbars**: On start up, ALT-Scann8 will try to adjust its size to the resolution of the screen, to make sure all user interface is accesible. However, in some cases this might result in fonts too small to be readable. In such cases, you can select a bigger font (next option) and enable scroll bars with this option so that the UI is both readable and accesible.
+* **Main UI font size**: Establishes the base font used in the main UI. You might want to make the font bigger, and to activate scrollbars, if your screen resolution is smaller than HD
+* **Resolution**: Resolution to use to capture film frames. Note that resolution below 2028x1520 will anyhow use raw sensor resolution of  2028x1520, so the only advantage of using them would be the smaller file size.
+* **Type**: Format to use for when saving the file, 3 options are available:
+  * **JPG**: standard JPG capture, lossy compression, but using 95% quality in PIL save method
+  * **PNG**: Lossless compression, better quality than JPG, however file sizes are substantially bigger, and therefore scan process will be slower. In this case image is saved directly from the PiCamera2 library, as it is substantially faster than PIL library (however this has the drawback that negative capture when using PNG is not possible).
+  * **DNG**: Lossless raw image format. Also saved directly from PiCamera2 library, same constrain as PNG (no negative capture possible). **This format cannot be handled by AfterScan**, you'll need to convert it to JPG or PNG elsewhere.
+* **Base Folder**: Selects the default folder used by ALT-Scann8 when creating a new folder using the 'New' button
+* **Debug level**: Selects the debug level. Use when reporting a problem
