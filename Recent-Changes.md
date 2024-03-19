@@ -14,6 +14,7 @@
   * Merge exposure/WB 'match wait' check-boxes in a single one
   * Only manual Exp/WB values are persisted in session data, not automatic ones
   * Arduino 1.0.20: Rwnd/FF with film in film gate, fixed Film-in-film-gate protection, broken due to another change 
+  * **If you have problems, please try deleting the ALT-Scann8.json file**
 * 7th Mar 2024 - ALT-Scann8 1.10.17
   * Autosize: On startup UI resizes itself to match screen size. **It might result in font being too small**, if screen resolution is too low. In such cases you can us command line parameters '-f <font size>' (to set a bigger font) and -b (to add scrollbars to UI to make all elements accesible)
   * Store manual WB values separated from AWB calculated ones
