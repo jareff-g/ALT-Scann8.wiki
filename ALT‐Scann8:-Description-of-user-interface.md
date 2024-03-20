@@ -12,7 +12,7 @@
 * **Scanned frames**: Displays the sequential number of the frame being scanned. It also displays:
   * The number of frames scanned per minute, calculation based in the last 60 seconds
   * The timestamp of the current frame since the start of the scan (basically converting the number of scanned frames to time, accounting for the film type)
-* **Frames to go**: If you enter here the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per rell depending on reel diameter and film type:
+* **Frames to go**: If you enter here the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per reel depending on reel diameter and film type:
   | Reel diam. | Frames 8mm | Frames S8 |
   | -------- | -------- | -------- |
   | 7,6 cm | 4150 | 3500 |
@@ -65,14 +65,14 @@
 * **Brightness/Contrast area**
   * **Brightness**: Adjusts the image brightness where -1.0 is very dark, 1.0 is very bright, and 0.0 is the default "normal" brightness.
   * **Contrast**: Sets the contrast of the image, where zero means "no contrast", 1.0 is the default "normal" contrast, and larger values increase the contrast proportionately.
-  * **Saturation**: Amount of color saturation, where zero produces greyscale images, 1.0 represents default "normal" saturation, and higher values produce more saturated colors.
+  * **Saturation**: Amount of color saturation, where zero produces grey-scale images, 1.0 represents default "normal" saturation, and higher values produce more saturated colors.
   * **Analog. gain (AnalogueGain)**: Analogue gain applied by the sensor.
   * **Sharpness**: Defines the sharpness of the camera at PiCamera2 level
   * **Exp. Comp. (ExposureValue)**: Exposure compensation value in "stops", which adjusts the target of the AEC/AGC algorithm. Positive values increase the target brightness, and negative values decrease it. Zero represents the base or "normal" exposure level.
 * **Frame align area**: These parameters are critical in achieving frames to be correctly positioned before the snapshot is taken. Since October 2023, both can be automatically calculated by ALT-Scann8, so no need to adjust them manually in most cases. If you face a specific case where automatic settings do not work, manual mode can be toggled by double clicking on the text box for each value. Anyhow below you can find a brief description of each field.
   * **Steps/Frame**: Number of steps to be performed by the stepper motor to advance to next frame. This parameter depends on the total diameter of the capstan (3D printer piece + thickness of material recovering it). Click on the button to toggle the automatic calculation of this parameter
   * **PT Level**: Since the previous parameter (steps/frame) may not not be enough to precisely position the frame, this second parameter is used to achieve a more precise position. After the stepper motor has unconditionally advanced the number of steps defined by the previous parameter, the scanner will perform additional steps, checking after each step if the photo-transistor has reached the level indicated here; If it does, it will stop and take the snapshot, otherwise it will perform another step and check again. This parameter depends on multiple factors, among them the IR led and photo-transistors used in each specific scanner build, but also the film might have an influence.
-  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is too big to be corrected with this parameter, you'll have to adjust the position of the filmgate, moving it to the left (moves the frame down) or to the right (moves it up). Click on the button to toggle the automatic calculation of this parameter
+  * **Fine tune**: Allows minor adjustment of the frame up or down. If the deviation is too big to be corrected with this parameter, you'll have to adjust the position of the film-gate, moving it to the left (moves the frame down) or to the right (moves it up). Click on the button to toggle the automatic calculation of this parameter
   * **Extra Steps**: When positive, will perform that number of steps, unconditionally, after a new frame has been detected, and before the snapshot of the frame is taken. If negative, it will be deducted dynamically from the steps/frame value, allowing the earlier frame detection. In principle negative values were not included since in theory they should not be required, but...
 * **Speed / Quality**
   * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). As of version 1.8.33, frame positioning should be quite stable even at the highest speed, but still recommendation is to start with 5 and test up and down from there to select the speed best adapted to your scanner
@@ -104,7 +104,7 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Expert mode**: Enables expert area of ALT-Scann8 user interface, allowing access to scanner advanced settings
 * **Experimental mode**: Enables experimental area of ALT-Scann8 user interface, allowing access to scanner settings which are still incomplete or not reliable enough
 * **Plotter window**: Activates plotter area, which displays the evolution of photo-transistor signal while scanning. Useful to adjust the height of the photo-transistor 
-* **Disable tooltips**: Tooltips ar enabled by default, which this option it is possible to disable (or re-enable) them
+* **Disable tooltips**: Tool-tips ar enabled by default, which this option it is possible to disable (or re-enable) them
 * **Keep widgets enabled**: Normally (almost) all widget are disabled while scanning, to avoid making accidental changes. However, if you need to make changes on the fly, you can keep camera and scanner control widgets enabled with this option
 * **Color coded buttons**: Option enabled by default. It you do not like to have non-default color sin widgets, you can disable it using this option
 * **Fahrenheit**: Displays Raspberry Pi temperature in Fahrenheit degrees
