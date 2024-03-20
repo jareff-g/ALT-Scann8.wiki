@@ -106,7 +106,7 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Plotter window**: Activates plotter area, which displays the evolution of photo-transistor signal while scanning. Useful to adjust the height of the photo-transistor 
 * **Disable tooltips**: Tooltips ar enabled by default, which this option it is possible to disable (or re-enable) them
 * **Keep widgets enabled**: Normally (almost) all widget are disabled while scanning, to avoid making accidental changes. However, if you need to make changes on the fly, you can keep camera and scanner control widgets enabled with this option
-* **Color coded buttons**: Option enable by default. It you do not like to have non-default color sin widgets, you can disable it using this option
+* **Color coded buttons**: Option enabled by default. It you do not like to have non-default color sin widgets, you can disable it using this option
 * **Fahrenheit**: Displays Raspberry Pi temperature in Fahrenheit degrees
 * **Display scrollbars**: On start up, ALT-Scann8 will try to adjust its size to the resolution of the screen, to make sure all user interface is accesible. However, in some cases this might result in fonts too small to be readable. In such cases, you can select a bigger font (next option) and enable scroll bars with this option so that the UI is both readable and accesible.
 * **Main UI font size**: Establishes the base font used in the main UI. You might want to make the font bigger, and to activate scrollbars, if your screen resolution is smaller than HD
