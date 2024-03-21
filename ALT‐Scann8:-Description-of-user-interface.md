@@ -98,7 +98,7 @@ Experimental mode can be enabled with command line parameter '-x'
 
 ## Settings popup window
 <p align="left">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d9ea7cbc-b225-44e2-bd06-f4cb8ee26132" width="200" />        <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/98537fe0-c85a-48b3-b3be-d4c321fb6a88" width="550" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d9ea7cbc-b225-44e2-bd06-f4cb8ee26132" width="200" />        <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/f6f24160-1f1f-40e9-86aa-88cbc285cc64" width="550" />
 </p>
 
 * **Simplified UI**: Displays a smaller user interface by removing several areas (expert, experimental, plotter, statistics)
