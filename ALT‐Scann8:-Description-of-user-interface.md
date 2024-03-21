@@ -1,6 +1,6 @@
 # Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/cf8ca96e-cd35-414c-8cbc-32264d0a5536" width="800" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/42b4d62a-b1c3-4ca1-a314-2fe64d8553ff" width="800" />
 </p>
 
 ## Main window
@@ -98,12 +98,10 @@ Experimental mode can be enabled with command line parameter '-x'
 
 ## Settings popup window
 <p align="left">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/927be458-e8d8-4a33-b8df-f9fb99a51561" width="200" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d9ea7cbc-b225-44e2-bd06-f4cb8ee26132" width="200" />        <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/98537fe0-c85a-48b3-b3be-d4c321fb6a88" width="550" />
 </p>
 
-* **Expert mode**: Enables expert area of ALT-Scann8 user interface, allowing access to scanner advanced settings
-* **Experimental mode**: Enables experimental area of ALT-Scann8 user interface, allowing access to scanner settings which are still incomplete or not reliable enough
-* **Plotter window**: Activates plotter area, which displays the evolution of photo-transistor signal while scanning. Useful to adjust the height of the photo-transistor 
+* **Simplified UI**: Displays a smaller user interface by removing several areas (expert, experimental, plotter, statistics)
 * **Disable tooltips**: Tool-tips ar enabled by default, which this option it is possible to disable (or re-enable) them
 * **Keep widgets enabled**: Normally (almost) all widget are disabled while scanning, to avoid making accidental changes. However, if you need to make changes on the fly, you can keep camera and scanner control widgets enabled with this option
 * **Color coded buttons**: Option enabled by default. It you do not like to have non-default color sin widgets, you can disable it using this option
