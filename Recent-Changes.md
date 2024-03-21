@@ -1,3 +1,22 @@
+* 21st March 2024 - ALTScann8 1.10.46
+  * Minimize settings popup window when selecting home folder, to prevent it hides folder selection dialog
+  * Replace expert/experimental/plotter modes by simplified UI mode
+  * When simplified UI is enabled, arrange settings as follows:
+    * Exposure = Automatic
+    * WB = Automatic
+    * Steps per frame = Automatic
+    * PT level = Automatic
+    * Frame fine tune = 20%
+    * Scan speed = 5
+  * Add 'Capstan diameter' to settings popup so that default number of steps per frame is calculated based on it
+  * Rearrange/rename 'Scanned Frames' and 'Frames to go' boxes (same values organized differently)
+  * Display base folder in relevant button in settings popup window
+  * Bugfix: Enable/disable plotter mode in Arduino when switching UI simplified mode
+  * Persist log level in configuration file
+  * Arduino 1.0.21:
+    * Make auto PT level range wider (10-90% instead of 20-80%)
+    * Increase speed of film forward function (film backward left as is since it requires manual intervention)
+    * Reduce frequency of take-up reel when performing film forward function
 * 19th March 2024 - ALT-Scann8 1.10.45 - Main changes commits 8-19 March (ALT-Scann 1.10.18-44)
   * Create button 'Settings' to display settings popup 
   * Add new option to settings: 'Color coded buttons' to highlight buttons with specific colors when active
