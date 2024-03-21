@@ -98,10 +98,13 @@ Experimental mode can be enabled with command line parameter '-x'
 
 ## Settings popup window
 <p align="left">
-<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d9ea7cbc-b225-44e2-bd06-f4cb8ee26132" width="200" />        <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/f6f24160-1f1f-40e9-86aa-88cbc285cc64" width="550" />
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d9ea7cbc-b225-44e2-bd06-f4cb8ee26132" width="200" />
 </p>
 
 * **Simplified UI**: Displays a smaller user interface by removing several areas (expert, experimental, plotter, statistics)
+<p align="left">
+<img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/f6f24160-1f1f-40e9-86aa-88cbc285cc64" width="400" />
+</p>
 * **Disable tooltips**: Tool-tips ar enabled by default, which this option it is possible to disable (or re-enable) them
 * **Keep widgets enabled**: Normally (almost) all widget are disabled while scanning, to avoid making accidental changes. However, if you need to make changes on the fly, you can keep camera and scanner control widgets enabled with this option
 * **Color coded buttons**: Option enabled by default. It you do not like to have non-default color sin widgets, you can disable it using this option
