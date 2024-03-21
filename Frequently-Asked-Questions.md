@@ -9,8 +9,9 @@ Table of Contents:
 * [Question 8](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-8): **Before I start** scanning a movie, which points should I check to make sure everything is ready?
 * [Question 9](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9): **Frame detection issues**, what are the possible causes?
 * [Question 10](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-10): The film is not advancing one frame at a time. Instead, it appears to **move a fraction of a frame**, either upwards or downwards. What could be the reason?
-* [Question 11](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-11): While scanning a film, I can see scanning speed variations as it progress. What is the reason for this to happen?
-* [Question 12](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-12): The UI of ALT-Scann8 is too big for my screen maximum resolution. Do I have any options apart from replacing it with a screen supporting a higher resolutions? 
+* [Question 11](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-11): While scanning a film, I can see **scanning speed variations** as it progress. What is the reason for this to happen?
+* [Question 12](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-12): The UI of ALT-Scann8 is **too big for my screen maximum resolution**. Do I have any options apart from replacing it with a screen supporting a higher resolution? 
+* [Question 13](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-13): In the average time spent statistics, I see that the **times for AE/AWB keep increasing even when margin wait is disabled**. What is the reason for this?
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -113,3 +114,8 @@ Table of Contents:
 **A:** You have two command line options that can help with that:
 * -b: Forces scrollbars to be added to ALT-Scann8 main window, allowing you to scroll to access areas of the UI that won't fit in your screen
 * -f: Sets the base font size of ALT-Scann8 UI (11 by default). By setting a smaller font size, the whole UI will adjust to it, so that you should be able to make it fit in screens with smaller resolution. However, this might cause some parts of the UI to be harder to read.
+***
+#### <a name="question-13"></a> Question 13
+**Q:** In the average time spent statistics, I see that the times for AE/AWB keep increasing even when margin wait is disabled. What is the reason for this?
+
+**A:** The reason for those counters to keep increasing even if wait margin is disabled is because, even when wait margin is disabled, there is a fragment of time spent retrieving the current value of the exposure and white balance values in order to update them in the user interface. If you want to minimize that time you can do so increasing the 'Preview' module to reduce the frequency of UI updates (preview image and automatic exposure/white balance values).
