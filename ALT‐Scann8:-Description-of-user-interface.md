@@ -97,12 +97,12 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
 
 ## Settings popup window
-<p align="left">
+<p align="center">
 <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/d9ea7cbc-b225-44e2-bd06-f4cb8ee26132" width="200" />
 </p>
 
 * **Simplified UI**: Displays a smaller user interface by removing several areas (expert, experimental, plotter, statistics). When simplified UI is enabled, automatic settings for exposure, white balance, steps per frame and phototransistor level are enabled as well
-<p align="left">
+<p align="center">
 <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/f6f24160-1f1f-40e9-86aa-88cbc285cc64" width="400" />
 </p>
 
