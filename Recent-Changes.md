@@ -15,7 +15,8 @@
     * Capture resolution
     * HDR Active
     * HDR settings
-  * Added QR code in debug mode with debug info (qrcode library needs to be installed => 'sudo apt install python3-qrcode')
+  * Added QR code in debug mode with debug info
+    * Requires qrcode library to be installed: _sudo apt install python3-qrcode_
   * Add library versions to QR code
   * Display popup with QR info when clicking on QR code
 * 21st March 2024 - ALTScann8 1.10.46
