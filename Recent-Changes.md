@@ -1,3 +1,23 @@
+* 24th March 2024 - ALTScann8 1.10.53
+  * Bugfix: Set manual exposure at camera when disabling automatic
+  * Bugfix: Do not allow to set a non-existing folder as base folder
+  * Bugfix: Resolution was not saved
+  * Set 'Settings' button at the bottom of the top left area of main window
+  * Make S8/R8 buttons fill the frame they are in
+  * Add 'ms' label after exposure spinbox
+  * Separate configuration data from session info. Configuration always loaded, session info optional. Session data includes:
+    * Negative image
+    * Film Type
+    * Scanned frames
+    * Pending frames
+    * File type
+    * Target directory
+    * Capture resolution
+    * HDR Active
+    * HDR settings
+  * Added QR in debug mode with debug info
+  * Add library versions to QR code
+  * Display popup with QR info when clicking on QR code
 * 21st March 2024 - ALTScann8 1.10.46
   * Minimize settings popup window when selecting home folder, to prevent it hides folder selection dialog
   * Replace expert/experimental/plotter modes by simplified UI mode
