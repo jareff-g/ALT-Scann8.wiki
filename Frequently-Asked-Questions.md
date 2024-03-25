@@ -12,7 +12,7 @@ Table of Contents:
 * [Question 11](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-11): While scanning a film, I can see **scanning speed variations** as it progress. What is the reason for this to happen?
 * [Question 12](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-12): The UI of ALT-Scann8 is **too big for my screen maximum resolution**. Do I have any options apart from replacing it with a screen supporting a higher resolution? 
 * [Question 13](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-13): In the average time spent statistics, I see that the **times for AE/AWB keep increasing even when margin wait is disabled**. What is the reason for this?
-* [Question 14](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-14): When starting ALT-Scann8, I can see an error message 'QR Import issue'. Despite the error, everything seems to work normally. What is the reason for this?
+* [Question 14](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-14): When starting ALT-Scann8, I can see an error message **'QR Import issue'**. Despite the error, everything seems to work normally. What is the reason for this?
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
