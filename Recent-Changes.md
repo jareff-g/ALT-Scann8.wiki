@@ -1,4 +1,17 @@
-* 24th March 2024 - ALTScann8 1.10.53
+* 25th November 2024 - ALT-Scann8 1.10.63 (delivered in develop branch only)
+  * Feature: Rearrange frames to make QR code bigger
+  * Bugfix: Fix issue while switching from automatic exposure to manual
+  * Bugfix: Fix issue when disabling debug mode in simplified UI
+  * Feature: Give user the possibility to abort if base folder or target folder are not accessible
+  * Feature: Add new control to allow setting UV led brightness
+  * Feature: Add new button to allow manual activation of plotter (to allow PT/UV led adjustment)
+  * Bugfix: Auto stop by number of frames only if selected (before ti was happening unconditionally, when counter reached zero)
+  * Bugfix: Set proper resolution on startup, when previous session info is not restore
+  * Bugfix: Correct typo in set_base_folder, when calling AskDirectory (paretn instead of parent)
+  * Bugfix: Fix preview module display: Not having any effect (all frames displayed independently of value)
+  * Bugfix: 'Damaged film' frame was not fitting within the main window
+  * Bugfix: Collect film faster when doing film slow forward
+* 24th March 2024 - ALT-Scann8 1.10.53
   * Bugfix: Set manual exposure at camera when disabling automatic
   * Bugfix: Do not allow to set a non-existing folder as base folder
   * Bugfix: Resolution was not saved
