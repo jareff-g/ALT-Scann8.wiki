@@ -13,6 +13,7 @@ Table of Contents:
 * [Question 12](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-12): The UI of ALT-Scann8 is **too big for my screen maximum resolution**. Do I have any options apart from replacing it with a screen supporting a higher resolution? 
 * [Question 13](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-13): In the average time spent statistics, I see that the **times for AE/AWB keep increasing even when margin wait is disabled**. What is the reason for this?
 * [Question 14](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-14): When starting ALT-Scann8, I can see an error message **'QR Import issue'**. Despite the error, everything seems to work normally. What is the reason for this?
+* [Question 15](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-15): How can I have have a faster scanning?
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -125,3 +126,18 @@ Table of Contents:
 **Q:** When starting ALT-Scann8, I can see an error message 'QR Import issue'. Despite the error, everything seems to work normally. What is the reason for this?
 
 **A:** The reason for that message is because in version 1.10.53 a new (optional) feature was added to display some debug info encoded in a QR Code shown in the UI (so that it can be easily included in a screen shot when reporting a problem). To avoid the message, and benefit from the new feature, you need to install the 'qrcode' library, using the following command: _sudo apt install python3-qrcode_
+***
+#### <a name="question-15"></a> Question 15
+**Q:** How can I have have a faster scanning?
+
+**A:** There are a number of factors that have a direct influence in the overall scanning speed, but most often they also have a negative impact in the resulting quality. Here is a list of items to try:
+- Scan Speed: This is the obvious one. It's a dedicated parameter that decides the frequency of the scan main loop in the Arduino code. Higher values make the scan go faster.
+- Stabilization delay: This value (milliseconds) is the time the scanner waits between a new frame is detected and the capture is done. It allow for the film so stay still after advancing a frame. Shorter values will result in faster scanning speed, however they may also result in blurry images.
+- Match margin: When automatic exposure/automatic white balance are enabled, the Raspberry Pi HW camera needs some time to calculate the correct values for each new frame. This parameter allows to decide to which degree we want to wait for the automatic value to be completely calculated. 100% means the capture will be only performed once the automatic value is fully calculated, 0% means no wait at all (so that in scene changes with strong contrast the exposure/WB change will be visible allow the new few frames). Intermediate values give a compromise between speed and accuracy.
+- Preview module: This allow to reduce the time spent displaying preview frames by displaying only one frame every n frames. By defautl every frame is displayed (Preview module = 1)
+- Settings/Type, resolution: The file format and resolution used to save frames to disk also have an influence in the overall scanning speed. Higher resolutions and/or less compressed image formats imply slower speeds.
+- In order to see where time is spent, the 'Avrg time (ms)' section displays the average amount of time spent in each of the main operations:
+  - Save: Time spent saving frames to disk
+  - Prvw: Time spent displaying preview frames
+  - AWB: Time spent waiting for automatic white balance to stabilize
+  - AE: Time spent waiting for automatic exposure to stabilize
