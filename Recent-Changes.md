@@ -5,7 +5,7 @@
   * Feature: Give user the possibility to abort if base folder or target folder are not accessible
   * Feature: Add new control to allow setting UV led brightness
   * Feature: Add new button to allow manual activation of plotter (to allow PT/UV led adjustment)
-  * Bugfix: Auto stop by number of frames only if selected (before ti was happening unconditionally, when counter reached zero)
+  * Bugfix: Auto stop by number of frames only if selected (before it was happening unconditionally, when counter reached zero)
   * Bugfix: Set proper resolution on startup, when previous session info is not restore
   * Bugfix: Correct typo in set_base_folder, when calling AskDirectory (paretn instead of parent)
   * Bugfix: Fix preview module display: Not having any effect (all frames displayed independently of value)
