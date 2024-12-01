@@ -6,7 +6,7 @@
   * Feature: Add new control to allow setting UV led brightness
   * Feature: Add new button to allow manual activation of plotter (to allow PT/UV led adjustment)
   * Bugfix: Auto stop by number of frames only if selected (before it was happening unconditionally, when counter reached zero)
-  * Bugfix: Set proper resolution on startup, when previous session info is not restore
+  * Bugfix: Set proper resolution on startup, when previous session info is not restored
   * Bugfix: Correct typo in set_base_folder, when calling AskDirectory (paretn instead of parent)
   * Bugfix: Fix preview module display: Not having any effect (all frames displayed independently of value)
   * Bugfix: 'Damaged film' frame was not fitting within the main window
