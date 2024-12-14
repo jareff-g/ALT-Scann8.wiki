@@ -1,3 +1,6 @@
+* 14th December 2024 - ALT-Scann8 1.10.64 (delivered in develop branch only) + Controller 1.0.24
+  * Change algorithm to control scan speed in controller 
+  * Fix bug in UI: Match margin spinbox disabled on startup when checkbox enabled
 * 25th November 2024 - ALT-Scann8 1.10.63 (delivered in develop branch only)
   * Feature: Rearrange frames to make QR code bigger
   * Bugfix: Fix issue while switching from automatic exposure to manual
