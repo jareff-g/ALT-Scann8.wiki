@@ -1,3 +1,8 @@
+* 1st January 2025 - ALT-Scann 8 1.10.67 (delivered in develop branch only) + Controller 1.0.26
+  * Fix error in log when selecting empty folder as target folder (no functional impact)
+  * Change behavior when normalizing values): When value out of bounds, set to lower/higher instead of default.
+  * Bug fixed: When setting UV led brightness to less than 255, led was powering off right after clicking on 'start scan' button (there was an initial power on at the start, but remained off thereafter). The problem was caused by a 'tone' statement happening also when starting scanning, since in Arduino Nano the tone library uses the same timer than the Pin 11 uses for PWM mode. Performing the tone at the start, and introducing a small delay after, appears to fix the issue.
+  * Fix issue when opening popups (for 'target folder not available') before main window is created: Blank window was displayed in the background.
 * 14th December 2024 - ALT-Scann8 1.10.64 (delivered in develop branch only) + Controller 1.0.24
   * Change algorithm to control scan speed in controller 
   * Fix bug in UI: Match margin spinbox disabled on startup when checkbox enabled
