@@ -1,3 +1,21 @@
+* 27th January 2025 - New version ALT-Scann8 1.11.0
+  * All changes done in develop branch since 24th March 2024 have been merged into master branch. Details are listed below, plus the following changes done since last update of the wiki:
+    * Bugfix: Upon first run, without config file, initialize resolution to 2048x1520
+    * Bugfix: Handle capstan diameter properly (as float, also in spin-box)
+    * Bugfix: Partial revert to original scan speed algorithm 
+    * Bugfix: UV led brightness issue (when lower than 255)
+    * Bugfix: Issue with settings when starting for the first time: Retrieve base folder differently (impact when started from Thonny)
+    * Bugfix: Settings not properly saved when starting for the very first time
+    * Bugfix: Problem with floating point spin-boxes after activating preview window. It seems that PiCamera2 QT preview window is changing the LC_NUMERIC locale to be the same as the LANG locale, which is causing the floating point problem when the LANG locale uses a comma for the decimal separator. Apparently by default in python the LC_NUMERIC locale is not set, which defaults to use always a dot for decimal separator in any language. So, to resolve this, the value of LC_LOCALE is saved at program startup, and restored each time the preview window in closed.
+    * Enhancement: Removed redundant code, improve auto frame steps calculation
+    * Enhancement: Keep current AE/AWB value when switching to manual
+    * Bugfix: Fix Auto-Stop radio buttons UI, not disabled when checkbox disabled after changing selected radio button
+    * Bugfix: Zoom view issues, view not fully restored after zoom disabled, and UI status (focus + zoom buttons) not properly restored if focus view closed using window close button ('X')
+    * Bugfix: Remove wrong command assigned to font size and capstan diameter boxed in settings popup
+    * Bugfix: Set auto exposure enabled when starting for the first time (no config file)
+    * Bugfix: If Auto exposure not enabled in configuration file, start with manual exposure settings
+    * Bugfix: When starting for the first time, auto-stop should be disabled, and options grayed out
+    * Bugfix: Fix default value of frame fine tune at startup (set to 20, but saved as 50 if no other changes are done)
 * 1st January 2025 - ALT-Scann 8 1.10.67 (delivered in develop branch only) + Controller 1.0.26
   * Fix error in log when selecting empty folder as target folder (no functional impact)
   * Change behavior when normalizing values): When value out of bounds, set to lower/higher instead of default.
@@ -5,7 +23,7 @@
   * Fix issue when opening popups (for 'target folder not available') before main window is created: Blank window was displayed in the background.
 * 14th December 2024 - ALT-Scann8 1.10.64 (delivered in develop branch only) + Controller 1.0.24
   * Change algorithm to control scan speed in controller 
-  * Fix bug in UI: Match margin spinbox disabled on startup when checkbox enabled
+  * Fix bug in UI: Match margin spin-box disabled on startup when checkbox enabled
 * 25th November 2024 - ALT-Scann8 1.10.63 (delivered in develop branch only)
   * Feature: Rearrange frames to make QR code bigger
   * Bugfix: Fix issue while switching from automatic exposure to manual
@@ -15,7 +33,7 @@
   * Feature: Add new button to allow manual activation of plotter (to allow PT/UV led adjustment)
   * Bugfix: Auto stop by number of frames only if selected (before it was happening unconditionally, when counter reached zero)
   * Bugfix: Set proper resolution on startup, when previous session info is not restored
-  * Bugfix: Correct typo in set_base_folder, when calling AskDirectory (paretn instead of parent)
+  * Bugfix: Correct typo in set_base_folder, when calling AskDirectory (parent instead of parent)
   * Bugfix: Fix preview module display: Not having any effect (all frames displayed independently of value)
   * Bugfix: 'Damaged film' frame was not fitting within the main window
   * Bugfix: Collect film faster when doing film slow forward
@@ -25,7 +43,7 @@
   * Bugfix: Resolution was not saved
   * Set 'Settings' button at the bottom of the top left area of main window
   * Make S8/R8 buttons fill the frame they are in
-  * Add 'ms' label after exposure spinbox
+  * Add 'ms' label after exposure spin-box
   * Separate configuration data from session info. Configuration always loaded, session info optional. Session data includes:
     * Negative image
     * Film Type
