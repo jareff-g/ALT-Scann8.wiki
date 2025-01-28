@@ -1,3 +1,5 @@
+* 28th January 2023 - ALT-Scann8 controller 1.1.0
+  * Fix to improve synchronization of first frame after starting scan process. Before it could take up to 5 frames before gettign a full frame, now it will take one at most.
 * 27th January 2025 - New version ALT-Scann8 1.11.0
   * All changes done in develop branch since 24th March 2024 have been merged into master branch. Details are listed below, plus the following changes done since last update of the wiki:
     * Bugfix: Upon first run, without config file, initialize resolution to 2048x1520
