@@ -1,3 +1,5 @@
+* 28th January 2023 - ALT-Scann8 1.11.1
+  * Fixed scan process slowdown issue. Root cause was the integrated plotter, that was refreshed inside the Arduino loop, and was too heavy for the available time slice. To avoid the issue, the integrated plotter is updated differently (rolling instead of scrolling display) so that it can be managed within the available tile slice. Also, by clicking on the integrated plotter window, the plotter can be disabled entirely, or even reverted back to the scrolling, heavy version if wished (but the slowdown problem will happen for sure).
 * 28th January 2023 - ALT-Scann8 controller 1.1.0
   * Fix to improve synchronization of first frame after starting scan process. Before it could take up to 5 frames before gettign a full frame, now it will take one at most.
 * 27th January 2025 - New version ALT-Scann8 1.11.0
