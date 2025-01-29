@@ -77,7 +77,7 @@
 * **Speed / Quality**
   * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). As of version 1.8.33, frame positioning should be quite stable even at the highest speed, but still recommendation is to start with 5 and test up and down from there to select the speed best adapted to your scanner
   * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken. Recommended value is 100 ms, but this should be quite specific to each scanner 
-* **Plotter area**: Enabled with the '-p' command line parameter. Displays the photo-transistor level (in clue) as reported by Arduino, with the value of the maximum level reached, and the threshold level (in red) at which a frame will be detected. Useful to adjust the photo-transistor height without requiring Arduino IDE
+* **Plotter area**: Displays the photo-transistor level (in blue) as reported by Arduino, with the value of the maximum level reached, and the threshold level (in red) at which a frame will be detected. Useful to adjust the photo-transistor height without requiring Arduino IDE. Clicking on this window will toggle between three display modes (rolling/scrolling/disabled). Be aware that the scrolling mode is quite CPU intensive to update and will cause the scanning speed to progressively slow down. For better results use the rolling mode, or simply keep  the display disabled.
 
 ### Experimental mode
 Experimental mode can be enabled with command line parameter '-x'
