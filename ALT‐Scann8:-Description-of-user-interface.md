@@ -97,6 +97,8 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it. Normally not needed since all motors are set in neutral by default (when no operation is ongoing)
 * **Emergency exit**: Exits ALT-Scann8 __without__ saving 
 * **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
+* **UV brightness**: Allow to tune the brightness of UV led (0 -off- to 255 -max-)
+* **Plotter on**: Keeps plotter activated for manual tunning of UV led height and/or brightness. 
 
 ## Settings popup window
 <p align="center">
