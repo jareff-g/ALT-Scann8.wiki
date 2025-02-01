@@ -39,8 +39,8 @@
   * **AWB**: Time spent waiting for white balance to converge to automatic value 
   * **AE**: Time spent waiting for exposure to converge to automatic value 
 * **Auto Exposure / White balance area**
-  * **Exposure**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
-  * **AWB Red/Blue**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
+  * **Exposure (Auto Exp)**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
+  * **WB Red/Blue (AWB Red/Blue)**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
   * **Match margin**: This one affects both automatic exposure and automatic white balance. When set at 0%, no margin will be allowed, the process will wait until the camera has determined the correct value for AE or AWB. 100% will allow some margin (8000 um for exposure, 1 for WB) so that the scanning process will continue as soon as the camera exposure ow white balance value is within that margin. Intermediate values allow to balance the scanning speed vs AE/AWB accuracy.
   * **Match wait**: Can be selected when the corresponding value is in automatic mode (green background button). When selected, the scanning process will wait until the camera sets the automatic exposure or white balance value (within the tolerance specified by 'Match margin field).
   * **AE Const. Mode (AeConstraintMode)**: Sets the constraint mode of the AEC/AGC algorithm
