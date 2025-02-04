@@ -1,3 +1,12 @@
+* 1st February 2025 - ALT-Scann8 User Interface 1.11.4
+  * Display text box to replace QR code if QR library not loaded
+  * Display controller version in main window title
+  * Add debug info in QR code to log file
+* 1st February 2025 - ALT-Scann8 User interface 1.11.3, Controller 1.1.2
+  * Change response to controller command CMD_VERSION_ID, previously returning only controller type (Nano or Pico), to return controller version as well.
+* 29th January 2024 - ALT-Scann8 user interface v1.11.2, Controller v 1.1.1
+  * Add vertical bar to signal progress of rolling plotter
+  * When clicking on 'Stop Scan' button, terminate process properly (before Arduino was stopping in frame detection error)
 * 28th January 2025 - ALT-Scann8 1.11.1
   * Fixed scan process slowdown issue. Root cause was the integrated plotter, that was refreshed inside the Arduino loop, and was too heavy for the available time slice. To avoid the issue, the integrated plotter is updated differently (rolling instead of scrolling display) so that it can be managed within the available tile slice. Also, by clicking on the integrated plotter window, the plotter can be disabled entirely, or even reverted back to the scrolling, heavy version if wished (but the slowdown problem will happen for sure).
 * 28th January 2025 - ALT-Scann8 controller 1.1.0
