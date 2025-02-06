@@ -1,6 +1,6 @@
 * 5th February 2025 - ALT-Scann8 user interface 1.11.5, ALT-Scann8 controller 1.1.3
   * Move log files to dedicated subfolder ('Logs')
-  * Add scan error counter in UI (number of steps required to detect frame differ more than 20% from calculated number based on capstan diameter). Usually these error happen if you are not using a pinch-roller, or if the capstan/pinch-roller are not clean
+  * Add scan error counter in UI (number of steps required to detect frame differ more than 20% from calculated number based on capstan diameter). Usually these error happen if you are not using a [pinch-roller](https://www.thingiverse.com/thing:5583753), or if the capstan/pinch-roller are [not clean](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-9)
   * Add separate log file for scan errors (''ScanErrors.YYYYMMDD.log) containing frames that failed the previous check, along with the number of steps that was required to detect them
 * 1st February 2025 - ALT-Scann8 User Interface 1.11.4
   * Display text box to replace QR code if QR library not loaded
