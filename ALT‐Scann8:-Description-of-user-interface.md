@@ -98,7 +98,7 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Emergency exit**: Exits ALT-Scann8 __without__ saving 
 * **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
 * **UV brightness**: Allow to tune the brightness of UV led (0 -off- to 255 -max-)
-* **Scan errors**: Number of errors while detecting next frame. It is considered an error when the number of motor steps required to detect next frame differs by more then 20% from the value calculated based on capstan diameter.
+* **Scan errors**: Number of errors while detecting next frame. It is considered an error when the number of motor steps required to detect next frame differs by more then 20% from the value calculated based on capstan diameter. Usually these errors happen if you are not using a pinch-roller, or if the capstan/pinch-roller are not clean
 * **Plotter on**: Keeps plotter activated for manual tunning of UV led height and/or brightness. 
 
 ## Settings popup window
