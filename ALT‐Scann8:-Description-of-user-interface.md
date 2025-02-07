@@ -1,6 +1,6 @@
 # Description of UI elements in ALT-Scann8
 <p align="center">
-<img src="https://github.com/user-attachments/assets/666c4cc1-f965-4f60-b121-eee5a774c68b" width="800" />
+<img src="https://github.com/user-attachments/assets/c07b2d8c-786b-4113-9c09-f8392008bfba" width="800" />
 </p>
 
 ## Main window
