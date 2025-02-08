@@ -1,5 +1,5 @@
 * 8th February 2025 - ALT-Scann8 User Interface 1.11.8, Controller 1.1.5
-  * Add misaligned frame errors using OpenCV (enabled by default, can be disabled)
+  * Add misaligned frame error detection using OpenCV (enabled by default, can be disabled)
     * Tested only on Super-8, needs to be tested on regular 8 as it might not work
   * Keep fixed scale in plotter window (to better track evolution)
   * Controller to report PT level upon detect frame message (debug purpose)
