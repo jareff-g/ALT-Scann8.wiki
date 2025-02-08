@@ -1,3 +1,9 @@
+* 8th February 2025 - ALT-Scann8 User Interface 1.11.8, Controller 1.1.5
+  * Add misaligned frame errors using OpenCV (enabled by default, can be disabled)
+    * Tested only on Super-8, needs to be tested on regular 8 as it might not work
+  * Keep fixed scale in plotter window (to better track evolution)
+  * Controller to report PT level upon detect frame message (debug purpose)
+  * Disable 'extra steps' checkbox when steps/frame set to manual
 * 7th February 2025 - ALT-Scann8 User interface 1.11.6
   * Replace scan errors entry by label, as no user input is required. Also add % of errors
 * 5th February 2025 - ALT-Scann8 user interface 1.11.5, ALT-Scann8 controller 1.1.3
