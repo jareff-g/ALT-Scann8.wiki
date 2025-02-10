@@ -1,3 +1,14 @@
+* 10th February 2025 - New utility: Frame Alignment Checker 1.0.1
+  * This utility can be used to perform an alignment check on existing captures. The code using to perform this check is the same as has been  recently introduced in ALT-Scann8 to perform the sam echeck while scanning is being performed
+* 10th February 2025 - ALT-Scann8 User Interface 1.11.14
+  * Move 'scan errors' counter to Frame align section, also rename to 'frame errors'
+  * Change width taken by some widgets to prevent lower control area to be wider than upper
+  * For existing config files, transform legacy name CentreWeighted to CentreWgt
+  * Remove test data from UI after latest changes
+  * Check frame misalignment also in DNG files (**Untested**)
+    * This feature requires a couple of libraries (rawpy, imageio) which have to be installed via pip, which I prefer not to do in my system. If you give it a try and it works, let me know and I'll remove the warning.   
+  * Fix bug when initializing widget when HDR Auto bracket enabled
+  * More accurate detection of misaligned frames by using a new method. It handles both S8/R8, and the tolerance can be adjusted
 * 8th February 2025 - ALT-Scann8 User Interface 1.11.8, Controller 1.1.5
   * Add misaligned frame error detection using OpenCV (enabled by default, can be disabled)
     * Tested only on Super-8, needs to be tested on regular 8 as it might not work
