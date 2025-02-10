@@ -1,7 +1,7 @@
 * 8th February 2025 - ALT-Scann8 User Interface 1.11.8, Controller 1.1.5
   * Add misaligned frame error detection using OpenCV (enabled by default, can be disabled)
     * Tested only on Super-8, needs to be tested on regular 8 as it might not work
-    * Also, it might not work when capturing to DNG files, since OpenCV does not support DNG directly (there is code to support DNG already implemented, however not tested as it required imhio and rawpy libraries which i prefer not to install on my system).
+    * Also, it might not work when capturing to DNG files, since OpenCV does not support DNG directly (there is code to support DNG already implemented, however not tested as it required imgio and rawpy libraries which i prefer not to install on my system).
   * Keep fixed scale in plotter window (to better track evolution)
   * Controller to report PT level upon detect frame message (debug purpose)
   * Disable 'extra steps' checkbox when steps/frame set to manual
