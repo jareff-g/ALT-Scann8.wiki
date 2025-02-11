@@ -8,3 +8,4 @@ Welcome to the ALT-Scann8 wiki!
 - [About the Raspberry Pi Pico version](https://github.com/jareff-g/ALT-Scann8/wiki/About-the-Pico-version)
 - [T-Scann 8 Mods](https://github.com/jareff-g/ALT-Scann8/wiki/T%E2%80%90Scann-8-mods)
 - [Recent changes](https://github.com/jareff-g/ALT-Scann8/wiki/Recent-Changes)   👈
+- [Misaligned frame detection](https://github.com/jareff-g/ALT-Scann8/wiki/Frame-alignment-detection)  🆕
