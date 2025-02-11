@@ -1,3 +1,5 @@
+* 11th February 2025 - ALT-Scann8 User Interface 1.11.15
+  * Integrate latest version of is_frame_centered function, same as in FrameAlignmentCheck
 * 11th February 2025 - FrameAlignmentChecker 1.0.3
   * Persist generated info in log file (dedicated directory)
   * Deal with borderline cases when detecting frame
