@@ -1,11 +1,17 @@
-* 11th February 2025 - ALT-Scann8 User Interface 1.11.15
-  * Integrate latest version of is_frame_centered function, same as in FrameAlignmentCheck
-* 11th February 2025 - FrameAlignmentChecker 1.0.3
+* 11th February 2025 - FrameAlignmentChecker 1.0.4
   * Persist generated info in log file (dedicated directory)
   * Deal with borderline cases when detecting frame
   * Allow clicking on text box to display reported image
   * Clean program termination (no errors)
   * Cleaner program structure (using main function)
+  * Handle case when letters are printed on the film, overlapping the hole (enforce hole minimum size)
+  * Set hourglass cursor while processing
+  * Display different counters for misaligned frames, and possibly empty frames
+  * Display binary B/W image if clicking with the right mouse button
+  * Write image path to command line if clicking with the middle mouse button
+  * Allow resizing the image with '+'/'-'
+* 11th February 2025 - ALT-Scann8 User Interface 1.11.16
+  * Integrate latest version of is_frame_centered function, same as in FrameAlignmentCheck
 * 10th February 2025 - New utility: Frame Alignment Checker 1.0.1
   * This utility can be used to perform an alignment check on existing captures. The code using to perform this check is the same as has been  recently introduced in ALT-Scann8 to perform the sam echeck while scanning is being performed
 * 10th February 2025 - ALT-Scann8 User Interface 1.11.14
