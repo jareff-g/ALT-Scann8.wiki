@@ -7,4 +7,4 @@ Besides this new feature in ALT-Scann8, and since the detection code was already
 <p align="center">
 <img src="https://github.com/user-attachments/assets/c95bd82f-d1bc-4daa-9737-16828d2ab5c3" width="800" />
 </p>
-Just to highlight the importance of a good set up, the snapshot above shows a check performed on 1000 frames, of which the first 100 were captured without the pinch-roller, and the following 800 with it. While 8 errors happened in the first 100 frames (remember empty frames are not necessarily errors), only 1 happened in the remaining 900.
+Just to highlight the importance of a good set up, the snapshot above shows a check performed on 1000 frames, of which the first 100 were captured without the pinch-roller, and the following 900 with it in place. While 8 errors happened in the first 100 frames (remember empty frames are not necessarily errors), only 1 happened in the remaining 900.
