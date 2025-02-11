@@ -5,6 +5,6 @@ Two kids of 'bad' frames are counted:
 
 Besides this new feature in ALT-Scann8, and since the detection code was already written, a standalone python app has been created (FrameAlignmentChecker.py) to allow performing the same alignment check on an existing set of frames. The results are displayed in the app and also logged to a file (same as in ALT-Scann8). To facilitate the analysis, the frames listed can be displayed by clicking on them with the mouse.
 <p align="center">
-<img src="https://github.com/user-attachments/assets/fb3f52dc-0668-4512-8231-dc18bb1d166a" width="800" />
+<img src="https://github.com/user-attachments/assets/346f6f99-46af-41d1-9a1c-602fcc6241b0" width="800" />
 </p>
 Just to highlight the importance of a good set up, the snapshot above shows a check performed on 1000 frames, of which the first 100 were captured without the pinch-roller, and the following 800 with it. While 8 errors happened in the first 100 frames (remember empty frames are not necessarily errors), only 1 happened in the remaining 900.
