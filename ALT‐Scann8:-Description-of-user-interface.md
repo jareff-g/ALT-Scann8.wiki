@@ -117,7 +117,7 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Fahrenheit**: Displays Raspberry Pi temperature in Fahrenheit degrees
 * **Display scrollbars**: On start up, ALT-Scann8 will try to adjust its size to the resolution of the screen, to make sure all user interface is accesible. However, in some cases this might result in fonts too small to be readable. In such cases, you can select a bigger font (next option) and enable scroll bars with this option so that the UI is both readable and accesible.
 * **Detect misaligned frames**: ALT-Scann8 will try to detect when a scanned frame is not properly aligned. When detection happens, a counter is increased, and the frame number is logged to a dedicated log file
-* **Misaling tolerance**: This parameter can be used to determine how tolerant the misalignment algorithm will be: Higher values mean higher tolerance
+* **Misalign tolerance**: This parameter can be used to determine how tolerant the misalignment algorithm will be: Higher values mean higher tolerance
 * **Main UI font size**: Establishes the base font used in the main UI. You might want to make the font bigger, and to activate scrollbars, if your screen resolution is smaller than HD
 * **Resolution**: Resolution to use to capture film frames. Note that resolution below 2028x1520 will anyhow use raw sensor resolution of  2028x1520, so the only advantage of using them would be the smaller file size.
 * **Type**: Format to use for when saving the file, 3 options are available:
