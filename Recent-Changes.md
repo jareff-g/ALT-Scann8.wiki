@@ -1,3 +1,18 @@
+* 12th February 2025 - Add DNG frame align checker
+  * ALT-Scann8 User Interface 1.11.17 
+    * Allow frame alignment check while capturing to DNG files
+      * This feature requires using the rawpy library, for which and I have not found a (simple) way to install it at system level in the Raspberry Pi, so needs to be installed using a python virtual environment. Here are the steps to do so:
+        * python -m venv --system-site-packages altscann8 # Creates a virtual environment named 'altscann8'. 'system-site-packages' is to allow the venv to access packages installed at system level
+        * source altscann8/bin/activate # Activates the virtual environment just created
+        * pip install rawpy # Install the rawpy library, required to handle DNG files in python 
+        * pip install numpy==1.26.4 # Required as when installing rawpy, pip will install a newer version of numpy that is not compatible with PiCamera2. Maybe just uninstalling the newer version on Numpy in the venv will also work, but I have not tested it
+        * python /home/juan/ALT-Scann8/ALT-Scann8-UserInterface.py # At this point ALT-Scann8 can be run, and it should be able to detect misalignments in DNG files
+        * deactivate # Exits the python virtual environment, returning to the standard command prompt
+        * To run ALT-Scann8 later on, remember you'll need always to activate the venv before, otherwise frame alignment detection will not be available for DNG files
+  * FrameAlignmentChecker 1.0.6
+    * Add support for frame alignment check of DNG files - Needs rawpy library
+    * Make zoom level persistent when opening new images 
+    * Image viewer: Replace opencv imshow with a tkinter popup window: Allow to display several windows at once and does not interfere with python mainloop
 * 11th February 2025 - FrameAlignmentChecker 1.0.4
   * Persist generated info in log file (dedicated directory)
   * Deal with borderline cases when detecting frame
