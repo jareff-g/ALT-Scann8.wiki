@@ -1,3 +1,7 @@
+* 13th February 20205 - ALT-Scann8 User Interface 1.11.18 
+  * Fix freeze when capturing to JPG with frame misalignment detection enabled 
+  * Add exception hook to capture unexpected exceptions to log file
+  * Fix bug in settings popup: Some settings (file type, frame alignment check) were not properly handled 
 * 12th February 2025 - Add DNG frame align checker
   * ALT-Scann8 User Interface 1.11.17 
     * Allow frame alignment check while capturing to DNG files
