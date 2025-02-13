@@ -99,6 +99,10 @@ Table of Contents:
   * Not using a [pinch roller](https://www.thingiverse.com/thing:5583753): Absence of pinch roller greatly degrades the ability of the capstan to move the film reliably. Without the pinch roller it is only the film tension that creates friction of the film against the capstan, and this is not always perfect. You might try to use lower scan speeds (which might increase the tension a bit) but still the best solution is to install a capstan.
   * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
   * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) every 10,000 frames or so (depends on the state of the scanned films), to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan), reducing the precision when positioning the frame. Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
+  * Worn out Capstan/Pinch roller: After a while, the capstan and pinch-roller will certainly become too worn out to be effective. At that point the only option is to replace the with brand new ones.
+<p align="left">
+<img src="https://github.com/user-attachments/assets/b2115c23-ebd3-4997-8136-d1e059493b7c" width="200" /><img src="https://github.com/user-attachments/assets/0691c887-0c51-4c46-b307-4c3e6b950132" width="200" />
+</p>
 ***
 #### <a name="question-10"></a> Question 10
 **Q:** The film is not advancing one frame at a time. Instead, it appears to move a fraction of a frame, either upwards or downwards. What could be the reason?
