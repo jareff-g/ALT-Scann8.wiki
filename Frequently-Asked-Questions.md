@@ -73,7 +73,7 @@ Table of Contents:
 
 **A:** Increase the 'Fine tune' value. This used to be a problems with ALT-Scann8 versions prior to 1.8.33, due to the PT level to trigger a frame being too low with the fine tune at minimum. After 1.8.33 a minimum level is enforced to guarantee detection in any case. To complement this information, below you can see how the automatic PT level feature works, adapting the threshold (in red) dynamically to the varying levels reported by the photo-transistor (in blue):
 
-<p align="left">
+<p align="center">
 <img src="https://github.com/jareff-g/ALT-Scann8/assets/98735354/19fe43dd-f434-4740-8c59-a43e2433d4a7" width="200" />
 </p>
 
@@ -100,7 +100,7 @@ Table of Contents:
   * Using the manual mode of the frame alignment settings (Steps/frame, PT Level): Manually setting the values for 'Steps/frame' and/or 'PT Level' might work for a while, but sooner or later frames are going to be misaligned again. This is due to changing film conditions (specially on big reels made up of different smaller ones) or to changing hardware conditions (see next point). Setting both items as AUTO will allow ALT-Scann8 to dynamically adapt on the fly.
   * Dirty Capstan/Pinch roller: I recommend to clean the capstan and pinch roller (water and soap only) every 10,000 frames or so (depends on the state of the scanned films), to remove dust and particles picked up from the films. Not doing it might cause a loss of adherence, resulting in a higher number of motor steps required to advance a frame (this is specially true if not using a capstan), reducing the precision when positioning the frame. Setting 'Steps/frame' as automatic might compensate for this, but in any case it is always better to keep both elements clean.
   * Worn out Capstan/Pinch roller: After a while, the capstan and pinch-roller will certainly become too worn out to be effective. At that point the only option is to replace the with brand new ones.
-<p align="left">
+<p align="center">
 <img src="https://github.com/user-attachments/assets/b2115c23-ebd3-4997-8136-d1e059493b7c" width="200" /><img src="https://github.com/user-attachments/assets/0691c887-0c51-4c46-b307-4c3e6b950132" width="200" />
 </p>
 ***
