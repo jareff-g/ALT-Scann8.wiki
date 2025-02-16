@@ -32,6 +32,7 @@ Table of Contents:
     * sudo apt install python3-numpy
     * sudo apt install python3-opencv
     * sudo apt install python3-psutil
+    * sudo apt install python3-qrcode
   * And that should be enough. In case of problems, open an [issue] and I'll try to help
 ***
 #### <a name="question-2"></a> Question 2
