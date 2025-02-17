@@ -1,3 +1,13 @@
+* 17th February 20205 - ALT-Scann8 User Interface 1.11.25
+  * Fix remaining bug in settings popup: Setting base folder should not affect target folder in use, only when selecting new one
+  * Adjust font size of 'Frame Errors' label
+  * Tune behavior of 'Existing' button on first start (start from base folder)
+  * Fix widget status issue for all 5 widgets related to frame misalignment detection
+  * Fixed regresion introduced by 1.11.20: ALT-Scann freezed upon first action (even clicking on 'exit') 
+  * Move misaligned frame detection checkbox to main UI
+  * Fix behavior of Base Folder/'Existing' button upon first run
+  * Fix focus view issue (capture resolution changes after focus view enabled)
+  * Integrate new version of rolling average 1.0.3
 * 13th February 20205 - ALT-Scann8 User Interface 1.11.18 
   * Fix freeze when capturing to JPG with frame misalignment detection enabled 
   * Add exception hook to capture unexpected exceptions to log file
