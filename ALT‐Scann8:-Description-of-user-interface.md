@@ -30,20 +30,25 @@
     * No film: When film is no longer detected at film gate
     * Count zero: When the frames-to-go counter reaches zero
 * **Film type**: Selects the type of film being scanned. R8 has bigger holes and smaller frames than S8 (details can be found in [Wikipedia](https://en.wikipedia.org/wiki/Super_8_film))
-* **RPi Temp.**: Raspberry Pi's temperature
-* **Movie Forward**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped. Real time display might be activated while the movie advances
-* **'<<'** (Rewind): Rewinds the film, with the film routed via the upper path of T-Scann 8. ALT-Scann 8 will try to detect if film is still routed via the film gate, and block the operation in case it does. However, the detection mechanism is based in parameters that might vary for each scanner, so be ready to power down your scanner the first time you try this in case it doesn't work.
-* **'>>'** (Fast Forward): Same as previous point, but advancing the film. Same warning.
-* **Negative film**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, as I do not have any, not sure resulting images will look fine)
+* **Capture info**: Resolution and file type being currently to capture the film frames
+* **Plotter area**: Displays the photo-transistor level (in blue) as reported by Arduino, with the value of the maximum level reached, and the threshold level (in red) at which a frame will be detected. Useful to adjust the photo-transistor height without requiring Arduino IDE. Clicking on this window will toggle between three display modes (rolling/scrolling/disabled). Be aware that the scrolling mode is quite CPU intensive to update and will cause the scanning speed to progressively slow down. For better results use the rolling mode, or simply keep  the display disabled.
+
+* **'◀' (Movie backwards)**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
+* **'▶' (Movie Forward)**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped. Real time display might be activated while the movie advances
+* **'◀◀'** (Rewind): Rewinds the film, with the film routed via the upper path of T-Scann 8. ALT-Scann 8 will try to detect if film is still routed via the film gate, and block the operation in case it does. However, the detection mechanism is based in parameters that might vary for each scanner, so be ready to power down your scanner the first time you try this in case it doesn't work.
+* **'▶▶'** (Fast Forward): Same as previous point, but advancing the film. Same warning.
 * **Focus view**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
 * **Zoom view**: While real time display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
 * **Zoom control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
-* **Settings**: Opens the settings window, where other non-critical options can be selected
+* **Negative film**: Inverts the color of the captured image to allow handling negative film (untested with actual negative film, as I do not have any, not sure resulting images will look fine)
+* **RPi Temp.**: Raspberry Pi's temperature
 * **Avg time**: Displays the average time (last 50 frames) spent in some scanning tasks:
   * **Save**: Time spent saving frame
   * **Prvw**: Time spent displaying preview image
   * **AWB**: Time spent waiting for white balance to converge to automatic value 
   * **AE**: Time spent waiting for exposure to converge to automatic value 
+* **Settings**: Opens the settings window, where other non-critical options can be selected
+
 * **Auto Exposure / White balance area**
   * **Exposure (Auto Exp)**: Clicking on this button toggles automatic exposure mode. When disabled, manual adjustment of exposure value of the camera is allowed.
   * **WB Red/Blue (AWB Red/Blue)**: Same as for the exposure, double clicking on any of these two buttons allows to toggle automatic white balance mode. When disabled, values for the red and blue gains of the camera can be manually set. 
@@ -86,7 +91,6 @@
 * **Speed / Quality**
   * **Scan speed**: This value allow adjusting the scan process speed. Can be set from 1 (slowest) to 10 (fastest). As of version 1.8.33, frame positioning should be quite stable even at the highest speed, but still recommendation is to start with 5 and test up and down from there to select the speed best adapted to your scanner
   * **Stabilization delay (ms)**: When using faster scan speeds, captured image can be blurry. This parameter pauses the process for the number of milliseconds stated in order to allow the film to completely stop before the snapshot is taken. Recommended value is 100 ms, but this should be quite specific to each scanner 
-* **Plotter area**: Displays the photo-transistor level (in blue) as reported by Arduino, with the value of the maximum level reached, and the threshold level (in red) at which a frame will be detected. Useful to adjust the photo-transistor height without requiring Arduino IDE. Clicking on this window will toggle between three display modes (rolling/scrolling/disabled). Be aware that the scrolling mode is quite CPU intensive to update and will cause the scanning speed to progressively slow down. For better results use the rolling mode, or simply keep  the display disabled.
 
 ### Experimental mode
 Experimental mode can be enabled with command line parameter '-x'
@@ -100,7 +104,6 @@ Experimental mode can be enabled with command line parameter '-x'
   * ⚠️ **Warning: This feature is experimental.**  Mertens algorithm used for merging the different exposures is applied to each set independently, which often results in slight different overall brightness, causing an ugly flickering in the final video. Together with the heavy processing required by this capture mode, both at scan time and during post-processing, is a good reason not to use this mode (alternatively, you can try to use the soon-to-be-added gamma correction feature in AfterScan)
 * **RW/FF speed**: Sets the speed of rewind/fast forward operation
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
-* **Movie backwards**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
 * **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it. Normally not needed since all motors are set in neutral by default (when no operation is ongoing)
 * **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
 * **UV brightness**: Allow to tune the brightness of UV led (0 -off- to 255 -max-)
