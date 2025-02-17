@@ -27,8 +27,8 @@ Table of Contents:
     * Enable VNC (optional, if you want to handle the Raspberry Pi desktop from your main desktop)
     * Enable SSH (optional, same as previous but command line only, more tricky to configure)
   * On the Raspberry Pi, you have to install some additional software. Open a shell and run the following commands:
-    * sudo apt-get install python3-tk
-    * sudo apt-get install python3-pil.imagetk
+    * sudo apt install python3-tk
+    * sudo apt install python3-pil.imagetk
     * sudo apt install python3-numpy
     * sudo apt install python3-opencv
     * sudo apt install python3-psutil
