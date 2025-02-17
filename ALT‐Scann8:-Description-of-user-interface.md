@@ -8,6 +8,7 @@
 
 ## Main window
 * **Exit**: Terminates application (current settings are saved on exit, so that they can be reloaded upon next start, to allow resuming work at the same point
+* **Exit (do not save)**: Exits ALT-Scann8 __without__ saving 
 * **START Scan**: Initiates the film scanning process
 * **Target Folder**: Defines the folder where scanned frames will be stored
   * **New**: Creates a new folder in user's home folder
@@ -15,7 +16,8 @@
 * **Scanned frames**: Displays the sequential number of the frame being scanned. It also displays:
   * The number of frames scanned per minute, calculation based in the last 60 seconds
   * The timestamp of the current frame since the start of the scan (basically converting the number of scanned frames to time, accounting for the film type)
-* **Frames to go**: If you enter here the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per reel depending on reel diameter and film type:
+* **Pending**:
+  * **Frames**: If you enter here the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per reel depending on reel diameter and film type:
   | Reel diam. | Frames 8mm | Frames S8 |
   | -------- | -------- | -------- |
   | 7,6 cm | 4150 | 3500 |
@@ -23,6 +25,10 @@
   | 13 cm | 16600 | 14000 |
   | 15 cm | 24900 | 21000 |
   | 18 cm | 33200 | 28000 |
+  * **Time**: Remaining time until full reel scanned (as per number of frames entered in previous item)
+  * **Auto Stop if**: If selected, allows to automatically stop the scan process when one of two conditions are met:
+    * No film: When film is no longer detected at film gate
+    * Count zero: When the frames-to-go counter reaches zero
 * **Film type**: Selects the type of film being scanned. R8 has bigger holes and smaller frames than S8 (details can be found in [Wikipedia](https://en.wikipedia.org/wiki/Super_8_film))
 * **RPi Temp.**: Raspberry Pi's temperature
 * **Movie Forward**: Advances the film, without scanning, while the film is routed via the film gate. Slightly faster than scanning in case some scene needs to be skipped. Real time display might be activated while the movie advances
@@ -32,9 +38,6 @@
 * **Focus view**: Activates PiCamera2 preview window. As stated in the readme of this project, preview mode of PiCamera 2 is not usable for scanning, however it is still a must to allow focusing the camera. Therefore it is only activated on demand via this button
 * **Zoom view**: While real time display is activated, this button zooms the image in order to make the film grain more visible, to facilitate the focusing process. 
 * **Zoom control**: While zooming into the image, allows to select a specific area of the image when performing focus. Also zoom in and out of the image
-* **Auto Stop if**: If selected, allows to automatically stop the scan process when one of two conditions are met:
-  * No film: When film is no longer detected at film gate
-  * Count zero: When the frames-to-go counter reaches zero
 * **Settings**: Opens the settings window, where other non-critical options can be selected
 * **Avg time**: Displays the average time (last 50 frames) spent in some scanning tasks:
   * **Save**: Time spent saving frame
@@ -99,7 +102,6 @@ Experimental mode can be enabled with command line parameter '-x'
 * **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
 * **Movie backwards**: Moves the film backwards. To be used carefully, since it requires constant manual action on the reel on the right size to collect the film being pulled by the capstan. Implemented since every now an then i was doing this by turning the capstan manually, not a big deal for a few frames, but painful for more.
 * **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it. Normally not needed since all motors are set in neutral by default (when no operation is ongoing)
-* **Emergency exit**: Exits ALT-Scann8 __without__ saving 
 * **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
 * **UV brightness**: Allow to tune the brightness of UV led (0 -off- to 255 -max-)
 * **Plotter on**: Keeps plotter activated for manual tunning of UV led height and/or brightness. 
