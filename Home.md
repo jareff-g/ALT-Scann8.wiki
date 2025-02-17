@@ -1,6 +1,6 @@
 Welcome to the ALT-Scann8 wiki!
 <p align="center">
-<img align="center" src="https://github.com/user-attachments/assets/5fe86c25-90ca-4649-8b9f-1d739f1f8828"/>
+<img align="center" src="https://github.com/user-attachments/assets/e45d13ba-2940-4274-98d7-01d600a5df22"/>
 </p>
 
 - [ALT-Scann8: Description of user interface](https://github.com/jareff-g/ALT-Scann8/wiki/ALT%E2%80%90Scann8:-Description-of-user-interface)
