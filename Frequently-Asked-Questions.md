@@ -13,7 +13,8 @@ Table of Contents:
 * [Question 12](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-12): The UI of ALT-Scann8 is **too big for my screen maximum resolution**. Do I have any options apart from replacing it with a screen supporting a higher resolution? 
 * [Question 13](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-13): In the average time spent statistics, I see that the **times for AE/AWB keep increasing even when margin wait is disabled**. What is the reason for this?
 * [Question 14](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-14): When starting ALT-Scann8, I can see an error message **'QR Import issue'**. Despite the error, everything seems to work normally. What is the reason for this?
-* [Question 15](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-15): How can I have have a faster scanning? 🆕
+* [Question 15](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-15): How can I have have a faster scanning?
+* [Question 16](https://github.com/jareff-g/ALT-Scann8/wiki/Frequently-Asked-Questions#question-16): How can I install the rawpy library (required to handle DNG files)? 🆕
 ***
 #### <a name="question-1"></a> Question 1
 **Q:** How do I set up my Raspberry Pi to run ALT-Scann 8?
@@ -148,3 +149,15 @@ Table of Contents:
   - Prvw: Time spent displaying preview frames
   - AWB: Time spent waiting for automatic white balance to stabilize
   - AE: Time spent waiting for automatic exposure to stabilize
+***
+#### <a name="question-16"></a> Question 16
+**Q:** How can I install the rawpy library (required to handle DNG files)?
+
+**A:** I have not found a (simple) way to install rawpy at system level in the Raspberry Pi, so it needs to be installed using a python virtual environment. Here are the steps to do so:
+  * python -m venv --system-site-packages altscann8 # Creates a virtual environment named 'altscann8'. 'system-site-packages' is to allow the venv to access packages installed at system level
+  * source altscann8/bin/activate # Activates the virtual environment just created
+  * pip install rawpy # Install the rawpy library, required to handle DNG files in python 
+  * pip install numpy==1.26.4 # Required as when installing rawpy, pip will install a newer version of numpy that is not compatible with PiCamera2. Maybe just uninstalling the newer version on Numpy in the venv will also work, but I have not tested it
+  * python /home/juan/ALT-Scann8/ALT-Scann8-UserInterface.py # At this point ALT-Scann8 can be run, and it should be able to detect misalignments in DNG files
+  * deactivate # Exits the python virtual environment, returning to the standard command prompt
+  * To run ALT-Scann8 later on, remember you'll need always to activate the venv before, otherwise frame alignment detection will not be available for DNG files
