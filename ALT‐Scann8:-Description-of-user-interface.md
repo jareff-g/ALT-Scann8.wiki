@@ -15,6 +15,7 @@
   * The timestamp of the current frame since the start of the scan (basically converting the number of scanned frames to time, accounting for the film type)
 * **Pending**:
   * **Frames**: If you enter here the remaining number of frames, it will display the estimated remaining time to complete the scanning process for the current reel. Here you some figures with the average number of frames per reel depending on reel diameter and film type:
+
   | Reel diam. | Frames 8mm | Frames S8 |
   | -------- | -------- | -------- |
   | 7,6 cm | 4150 | 3500 |
