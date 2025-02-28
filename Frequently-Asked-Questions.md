@@ -153,7 +153,7 @@ Table of Contents:
 #### <a name="question-16"></a> Question 16
 **Q:** How can I install the rawpy library (required to handle DNG files)?
 
-**A:** I have not found a (simple) way to install rawpy at system level in the Raspberry Pi, so it needs to be installed using a python virtual environment. Here are the steps to do so:
+**A:** If you have problems installing rawpi with 'apt install python3-rawpi', or with 'pip install rawpi', you can try with the steps below, to install it using a python virtual environment. Here are the steps to do so:
   * python -m venv --system-site-packages altscann8 # Creates a virtual environment named 'altscann8'. 'system-site-packages' is to allow the venv to access packages installed at system level
   * source altscann8/bin/activate # Activates the virtual environment just created
   * pip install rawpy # Install the rawpy library, required to handle DNG files in python 
