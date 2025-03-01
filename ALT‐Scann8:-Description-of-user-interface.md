@@ -5,7 +5,6 @@
 
 ## Main window
 * **Exit**: Terminates application (current settings are saved on exit, so that they can be reloaded upon next start, to allow resuming work at the same point
-* **Exit (do not save)**: Exits ALT-Scann8 __without__ saving 
 * **START Scan**: Initiates the film scanning process
 * **Target Folder**: Defines the folder where scanned frames will be stored
   * **New**: Creates a new folder in user's home folder
@@ -100,12 +99,16 @@ Experimental mode can be enabled with command line parameter '-x'
   * **Bracket width**: Sets the width of the multi-exposure bracket
   * **Auto bracket**: Alt-Scann8 will recalculate every 8 frames the bracket settings according to the automatic exposure reported by the camera, so that this exposure is in the middle of the bracket
   * ⚠️ **Warning: This feature is experimental.**  Mertens algorithm used for merging the different exposures is applied to each set independently, which often results in slight different overall brightness, causing an ugly flickering in the final video. Together with the heavy processing required by this capture mode, both at scan time and during post-processing, is a good reason not to use this mode (alternatively, you can try to use the soon-to-be-added gamma correction feature in AfterScan)
-* **RW/FF speed**: Sets the speed of rewind/fast forward operation
-* **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
-* **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it. Normally not needed since all motors are set in neutral by default (when no operation is ongoing)
-* **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
-* **UV brightness**: Allow to tune the brightness of UV led (0 -off- to 255 -max-)
-* **Plotter on**: Keeps plotter activated for manual tunning of UV led height and/or brightness. 
+* **Damaged film**: Facilitates manual scanning of films which have the sprocket holes damages, and cannot be recognized by ALT-Scann8. It allows you to advance the film by 5 or 20 stepper * 
+  * **Enable manual scan**: Activates manual scan mode, to allow (manually) processing film with broken sproket holes
+* **Miscellaneous**: Various settings without a practical use for day to day operations. Mainly exploraions in differents area that could be useful in the future for ALT-Scann8
+  **RW/FF speed**: Sets the speed of rewind/fast forward operation
+motor steps ('+5', '+20'), and take a snapshot of the current frame ('Snap')
+  * **Unlock reels**: Sometimes you will need to manually move the reels and/or capstan. This button will set the stepper motors in neutral so that you can do it. Normally not needed since all motors are set in neutral by default (when no operation is ongoing)
+  * **Preview module**: How often preview image (and statistics) are displayed (1 every n frames)
+  * **UV brightness**: Allow to tune the brightness of UV led (0 -off- to 255 -max-)
+  * **Plotter on**: Keeps plotter activated for manual tunning of UV led height and/or brightness. 
+  * **VisualDetect**: Enable to visually detect new frames usign OpenCV instead of the default Photo-transistor detection. Due to technical limitations, scan speed is mush slower than in the default mode. Only advantage is that alignment of frames at capture time is slightly better, although not perfect (and even then it heavily depends on each scanner build, results could be worse than with photo-transistor detection)
 
 ## Settings popup window
 <p align="center">
