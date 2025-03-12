@@ -107,6 +107,12 @@ Table of Contents:
 <img src="https://github.com/user-attachments/assets/b2115c23-ebd3-4997-8136-d1e059493b7c" width="200" /> <img src="https://github.com/user-attachments/assets/0691c887-0c51-4c46-b307-4c3e6b950132" width="200" />
 </p>
 
+  * Link between capstan and motor shaft too loose: It is important the the coupling between the capstan and the motor shaft is a tight as possible, otherwise it will fail to moving the film with the required precision. Since there are several factors that can affect the actual dimensions of 3D printed stuff, I recommend to create and print a tester piece (like the photo below) with beveled holes in different sizes, starting at the theoretical dimension of 5x4.5, and then scaling up by a factor of 0.02 each time. Then you can use it to find the best fit for your specific printer/material.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8815c87f-eab5-4e27-b001-c17c0ed5d9dc" width="200" />
+</p>
+
 ***
 #### <a name="question-10"></a> Question 10
 **Q:** The film is not advancing one frame at a time. Instead, it appears to move a fraction of a frame, either upwards or downwards. What could be the reason?
