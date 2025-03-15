@@ -1,4 +1,12 @@
-* 17th February 20205 - ALT-Scann8 User Interface 1.11.25
+* Update 15th March 2025: ALT-Scann8 1.20. For the moment only in [develop branch](https://github.com/jareff-g/ALT-Scann8/tree/develop). Main changes:
+  * Focus view now done on main window, no popup
+  * Automatic Fine Tune: Adapts value dynamically so that frame is centered as much as possible
+  * Result of scan session (frames scanned, number of errors) written to a file (ALT-Scann8.session.txt) in the captured frames folder (only when more than 1000 frames scanned in a row)
+  * Splash screen and logo added
+  * Added menus (for the moment only with links to help pages)
+  * VisualDetect experimental feature implemented: Frames detected usign OpenCV instead of photo-transistor. Works very slowly, not more precise that standard detection method via photo-transistor.
+  * Several bug fixes
+* 17th February 2025 - ALT-Scann8 User Interface 1.11.25
   * Fix remaining bug in settings popup: Setting base folder should not affect target folder in use, only when selecting new one
   * Adjust font size of 'Frame Errors' label
   * Tune behavior of 'Existing' button on first start (start from base folder)
