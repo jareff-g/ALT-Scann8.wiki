@@ -24,6 +24,8 @@ Table of Contents:
   * The Operating system on the Raspberry Pi needs to be Bullseye. Bookworm (newer) has not yet been tested, and versions older than Bullseye are (AFAIK) not compatible with PiCamera2, which is mandatory for ALT-Scann8. Even if you can use either 32 or 64 bit Bullseye, performance is much better with 64 bit, which is strongly reccommended (ALT-Scan 8 is not tested on the 32 bit version)
   * Once your OS is installed, you need to change a couple of things using 'raspi-config' (Interface options):
     * Enable I2C interface
+      * Add your user to the I2C group:
+        - sudo usermod -a -G i2c <username>
     * Disable legacy camera support
     * Enable VNC (optional, if you want to handle the Raspberry Pi desktop from your main desktop)
     * Enable SSH (optional, same as previous but command line only, more tricky to configure)
