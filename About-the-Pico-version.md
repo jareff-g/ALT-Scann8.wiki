@@ -1,3 +1,5 @@
+**Note:** The project to make an alternate PCB using a Pico instead of an Arduino has been dropped, it was too much for my electronics knowledge. If anyone is interested to continue with it let me know, I can provide the work done so far.
+
 The [ALT-Scann8-Pico-Controller.ino](https://github.com/jareff-g/ALT-Scann8/blob/master/ALT-Scann8-Pico-Controller.ino) file in this repo is the draft of a controller for a prototype scanner board using a Raspberry Pi Pico instead of an Arduino Nano. There is no specific objective of this design beside the challenge of doing it. Currently I'm testing this prototype, and will update this page with any progress I have.
 
 For now, if you are building the T-Scann 8 scanner, and want to use this alternative version of the software, please use [the Arduino version of the controller](https://github.com/jareff-g/ALT-Scann8/blob/master/ALT-Scann8-Controller.ino).
