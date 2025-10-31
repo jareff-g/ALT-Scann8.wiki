@@ -1,3 +1,8 @@
+* Update 31st October 2025: ALT-Scann 1.20.8 (in develop branch only)
+  - Fix bug when handling I/O error: Command was resent imediatly when exception happened, whereas the retry is don eby reentering the captule_loop to capture again same frame
+  - Fix inconsistencies in widget status in HWR capture (do not update HDR bracket widgets whe HDR disabled)
+  - Fix inconsistencies in widget status in miscellaneous area (RW/FF speed not disabled while scanning)
+* Update 25th October 2025: Merged all changes so far in develop branch to master branch
 * Update 15th March 2025: ALT-Scann8 1.20. For the moment only in [develop branch](https://github.com/jareff-g/ALT-Scann8/tree/develop). Main changes:
   * Focus view now done on main window, no popup
   * Automatic Fine Tune: Adapts value dynamically so that frame is centered as much as possible. A [new page](https://github.com/jareff-g/ALT-Scann8/wiki/Frame-Align-%E2%80%90-How-does-it-work%3F) on the topic of frame detection in ALT-Scann8 has been added.
