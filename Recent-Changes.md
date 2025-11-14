@@ -1,3 +1,5 @@
+* Update 14th November 2025: ALT-Scann 1.20.09
+  * Arrange Bad frames counter to prevent Frame Align area width changes with each update.
 * Update 31st October 2025: ALT-Scann 1.20.8 (in develop branch only)
   - Fix bug when handling I/O error: Command was resent imediatly when exception happened, whereas the retry is don eby reentering the captule_loop to capture again same frame
   - Fix inconsistencies in widget status in HWR capture (do not update HDR bracket widgets whe HDR disabled)
