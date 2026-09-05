@@ -1,3 +1,10 @@
+* Update 5th September 2026: ALT-Scann 1.20.12
+  * Frame Centering Fix: Resolved AttributeError in is_frame_centered by forcing image inputs (PIL/NumPy) to NumPy arrays before processing.
+  * HDR Dark Bracket Fix: Resolved periodic dark frame issues occurring every 8 frames in auto-bracket mode (PR https://github.com/jareff-g/ALT-Scann8/pull/277).
+  * Frame VCenter Scaling & Offset Fix: Fixed hole offset sign and preview-to-capture coordinate scaling during vertical frame centering (PR https://github.com/jareff-g/ALT-Scann8/pull/280).
+  * Focus View Crop Fix: Corrected unintended center cropping behavior on recent Linux kernel versions (PR https://github.com/jareff-g/ALT-Scann8/pull/275).
+  * Resolution Parsing Fix: Resolved string parsing errors when applying resolution fine-tuning settings (PR https://github.com/jareff-g/ALT-Scann8/pull/282).
+  * Note: Anyhow during the tests done for this release I have seen that the vertical centering is not working very well, I need to review it. For the moment it seems to work better with PT Level and Fine tune in manual.
 * Update 14th November 2025: ALT-Scann 1.20.09
   * Arrange Bad frames counter to prevent Frame Align area width changes with each update.
 * Update 31st October 2025: ALT-Scann 1.20.8 (in develop branch only)
