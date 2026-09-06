@@ -1,3 +1,5 @@
+* Update 6th September 2026: ALT-Scann 1.20.13, Arduino 1.1.12
+  * Dynamic max/min pt level values were converging too fast, so that the fine tune calculation doid not have enough margin to operate. Slowed down convergence, and now it works as expected.
 * Update 5th September 2026: ALT-Scann 1.20.12
   * Frame Centering Fix: Resolved AttributeError in is_frame_centered by forcing image inputs (PIL/NumPy) to NumPy arrays before processing.
   * HDR Dark Bracket Fix: Resolved periodic dark frame issues occurring every 8 frames in auto-bracket mode (PR https://github.com/jareff-g/ALT-Scann8/pull/277).
