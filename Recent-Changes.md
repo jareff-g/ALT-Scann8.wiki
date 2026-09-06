@@ -1,5 +1,6 @@
 * Update 6th September 2026: ALT-Scann 1.20.13, Arduino 1.1.12
   * Dynamic max/min pt level values were converging too fast, so that the fine tune calculation doid not have enough margin to operate. Slowed down convergence, and now it works as expected.
+  * **Historical Note / Regression:**: The instability in auto-centering (`GetLevelPT()`) was introduced in version **v1.0.6** ("More reactive PT automatic threshold") via commit [`6fdc09c`] https://github.com/YOUR_USER/YOUR_REPO/commit/6fdc09ca7dc213ece4241b7fdfe950ca7e9b5a22). That change accelerated the dynamic convergence rate to `-5` / `+15`, causing the signal amplitude to decay too rapidly and maxing out the `Fine Tune` threshold. This has been resolved in v1.1.13 by setting the convergence rate to `-1` / `+3` and stabilizing the re-evaluation window in Python (`auto_fine_tune_wait`).
 * Update 5th September 2026: ALT-Scann 1.20.12
   * Frame Centering Fix: Resolved AttributeError in is_frame_centered by forcing image inputs (PIL/NumPy) to NumPy arrays before processing.
   * HDR Dark Bracket Fix: Resolved periodic dark frame issues occurring every 8 frames in auto-bracket mode (PR https://github.com/jareff-g/ALT-Scann8/pull/277).
