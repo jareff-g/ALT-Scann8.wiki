@@ -1,3 +1,9 @@
+* Update (6th September 2026): ALT-Scann 1.20.13, Arduino 1.1.12
+  * Fixed a bug where dynamic max/min PT level values converged too rapidly, preventing the fine-tune calculation from operating within a sufficient margin. Convergence speed has been reduced, restoring expected behavior.
+  * Historical Note / Regression Details:
+    * Root Cause: Auto-centering instability (GetLevelPT()) was introduced in v1.0.6 ("More reactive PT automatic threshold", commit 6fdc09c). That commit increased the convergence rate to -5 / +15, causing rapid signal amplitude decay and maxing out the Fine Tune threshold.
+    * Fix: Resolved in v1.1.13 by lowering the convergence rate to -1 / +3 and stabilizing the Python re-evaluation window (auto_fine_tune_wait).
+    * Known Trade-off: Commit 6fdc09c originally addressed edge cases involving overexposed/transparent film around sprocket holes. These edge cases may temporarily regress. However, prioritizing stable baseline performance over extreme edge cases was necessary. A conflict-free fix for overexposed film will be investigated in a future update.
 * Update 6th September 2026: ALT-Scann 1.20.13, Arduino 1.1.12
   * Dynamic max/min pt level values were converging too fast, so that the fine tune calculation doid not have enough margin to operate. Slowed down convergence, and now it works as expected.
   * **Historical Note / Regression:**: The instability in auto-centering (`GetLevelPT()`) was introduced in version **v1.0.6** ("More reactive PT automatic threshold") via commit [`6fdc09c`](https://[github.com/jareff-g/ALT-Scann8/commit/6fdc09ca7dc213ece4241b7fdfe950ca7e9b5a22). That change accelerated the dynamic convergence rate to `-5` / `+15`, causing the signal amplitude to decay too rapidly and maxing out the `Fine Tune` threshold. This has been resolved in v1.1.13 by setting the convergence rate to `-1` / `+3` and stabilizing the re-evaluation window in Python (`auto_fine_tune_wait`).
